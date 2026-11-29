@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `mortifier` | adepta_sororitas | monstrous_creature | mortifier-heavy-bolters |
 | `piranha-skimmer` | tau_empire | fast_attack | piranha-fusion-blaster |
 | `raveners` | tyranids | fast_attack | thoracic-devourer |
 | `wraithguard` | aeldari | heavy_support | wraithcannon |
@@ -116,6 +117,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `mortifier-heavy-bolters` | adepta_sororitas | ballistic_slug |
 | `piranha-fusion-blaster` | tau_empire | energy_melta |
 | `thoracic-devourer` | tyranids | bio_weapon |
 | `wraithcannon` | aeldari | warp_daemon |
@@ -220,6 +222,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `mortifier-transhuman_dread` | `mortifier` | transhuman_dread | Warhammer 40,000 Faction Index: Adepta Sororitas |
 | `piranha-skimmer-velocity_discrepancy` | `piranha-skimmer` | velocity_discrepancy | Warhammer 40,000 Faction Index: T'au Empire |
 | `raveners-velocity_discrepancy` | `raveners` | velocity_discrepancy | Warhammer 40,000 Faction Index: Tyranids |
 | `wraithguard-warp_corruption` | `wraithguard` | warp_corruption | Warhammer 40,000 Faction Index: Aeldari |
@@ -355,7 +358,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 | line_infantry | 28 | cadian-shock-trooper |
 | heavy_support | 20 | — |
 | fast_attack | 22 | — |
-| monstrous_creature | 3 | — |
+| monstrous_creature | 4 | — |
 | vehicle | 0 | — |
 | lord_of_war | 0 | — |
 
@@ -365,6 +368,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-11-29 | `mortifier`, `mortifier-heavy-bolters`, `mortifier-transhuman_dread` | statvault-wiki-agent |
 | 2026-11-28 | `piranha-skimmer`, `piranha-fusion-blaster`, `piranha-skimmer-velocity_discrepancy` | statvault-wiki-agent |
 | 2026-11-27 | `raveners`, `thoracic-devourer`, `raveners-velocity_discrepancy` | statvault-wiki-agent |
 | 2026-11-26 | `wraithguard`, `wraithcannon`, `wraithguard-warp_corruption` | statvault-wiki-agent |

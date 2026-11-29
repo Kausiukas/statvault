@@ -1,0 +1,27 @@
+{
+  "id": "adc1a184-10cd-4f50-a157-61c15d211403",
+  "slug": "mortifier-heavy-bolters",
+  "name": "Mortifier Heavy Bolters",
+  "type": "ballistic_slug",
+  "faction": "adepta_sororitas",
+  "engineDamage": {
+    "baseDamage": 34,
+    "armorPenetration": 24,
+    "attacksPerSecond": 1.5,
+    "rangeMeters": 190,
+    "accuracyPercent": 72,
+    "projectileVelocityMps": 700,
+    "burstCount": 2,
+    "reloadTimeSeconds": 1.8
+  },
+  "loreDescriptor": {
+    "caliber": "Solid, explosive or mass-reactive projectile",
+    "propellant": "Chemical or electromagnetic launch system",
+    "muzzleVelocityMps": 900,
+    "effectiveRangeKm": 0.9,
+    "loreEffectDescription": "Mortifier Heavy Bolters is the selected primary armament for Mortifier. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Adepta Sororitas. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "mortifier-heavy-bolters-icon",
+  "artImagePath": "/assets/art/mortifier_heavy_bolters.jpg"
+}
