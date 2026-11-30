@@ -23,5 +23,9 @@
     "citation": "Warhammer 40,000 Faction Index: Adeptus Custodes. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
   },
   "iconSlug": "achillus-dreadspear-icon",
-  "artImagePath": "/assets/art/achillus_dreadspear.jpg"
+  "artImagePath": "assets/art/achillus-dreadspear_multiview_0.png",
+  "multiviewImages": [
+    "assets/art/achillus-dreadspear_multiview_0.png",
+    "assets/art/achillus-dreadspear_multiview_1.png"
+  ]
 }
