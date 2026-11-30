@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `achillus-dreadnought` | adeptus_custodes | vehicle | achillus-dreadspear |
 | `mortifier` | adepta_sororitas | monstrous_creature | mortifier-heavy-bolters |
 | `piranha-skimmer` | tau_empire | fast_attack | piranha-fusion-blaster |
 | `raveners` | tyranids | fast_attack | thoracic-devourer |
@@ -117,6 +118,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `achillus-dreadspear` | adeptus_custodes | melee_power |
 | `mortifier-heavy-bolters` | adepta_sororitas | ballistic_slug |
 | `piranha-fusion-blaster` | tau_empire | energy_melta |
 | `thoracic-devourer` | tyranids | bio_weapon |
@@ -222,6 +224,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `achillus-dreadnought-armor_durability` | `achillus-dreadnought` | armor_durability | Warhammer 40,000 Faction Index: Adeptus Custodes |
 | `mortifier-transhuman_dread` | `mortifier` | transhuman_dread | Warhammer 40,000 Faction Index: Adepta Sororitas |
 | `piranha-skimmer-velocity_discrepancy` | `piranha-skimmer` | velocity_discrepancy | Warhammer 40,000 Faction Index: T'au Empire |
 | `raveners-velocity_discrepancy` | `raveners` | velocity_discrepancy | Warhammer 40,000 Faction Index: Tyranids |
@@ -359,7 +362,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 | heavy_support | 20 | — |
 | fast_attack | 22 | — |
 | monstrous_creature | 4 | — |
-| vehicle | 0 | — |
+| vehicle | 1 | — |
 | lord_of_war | 0 | — |
 
 ---
@@ -368,6 +371,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-11-30 | `achillus-dreadnought`, `achillus-dreadspear`, `achillus-dreadnought-armor_durability` | statvault-wiki-agent |
 | 2026-11-29 | `mortifier`, `mortifier-heavy-bolters`, `mortifier-transhuman_dread` | statvault-wiki-agent |
 | 2026-11-28 | `piranha-skimmer`, `piranha-fusion-blaster`, `piranha-skimmer-velocity_discrepancy` | statvault-wiki-agent |
 | 2026-11-27 | `raveners`, `thoracic-devourer`, `raveners-velocity_discrepancy` | statvault-wiki-agent |

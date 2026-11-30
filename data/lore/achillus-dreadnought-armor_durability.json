@@ -1,0 +1,18 @@
+{
+  "id": "ae202d0d-a1a3-4b9d-a8a0-d5519dbd3bad",
+  "unitSlug": "achillus-dreadnought",
+  "category": "armor_durability",
+  "citation": {
+    "title": "Warhammer 40,000 Faction Index: Adeptus Custodes",
+    "author": "Games Workshop",
+    "publisher": "Games Workshop",
+    "publicationYear": 2023,
+    "pageOrChapter": "Faction datasheet; exact page pending moderator verification"
+  },
+  "excerpt": "Editorial research note for Contemptor-Achillus Dreadnought: this provisional annotation maps its battlefield identity and primary armament to a Warcore estimate. Verify the quantitative claims against the current official datasheet and a supporting narrative source before approval.",
+  "discrepancyFactor": 1.5,
+  "approvedByModerator": false,
+  "submittedAt": "2026-11-30T05:01:05.599Z",
+  "submittedBy": "statvault-wiki-agent",
+  "upvotes": 0
+}

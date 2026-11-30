@@ -1,0 +1,27 @@
+{
+  "id": "4a4accb0-05b9-4f63-a9f3-51e5c855f812",
+  "slug": "achillus-dreadspear",
+  "name": "Achillus Dreadspear",
+  "type": "melee_power",
+  "faction": "adeptus_custodes",
+  "engineDamage": {
+    "baseDamage": 58,
+    "armorPenetration": 55,
+    "attacksPerSecond": 1.7,
+    "rangeMeters": 2,
+    "accuracyPercent": 86,
+    "projectileVelocityMps": 0,
+    "burstCount": 1,
+    "reloadTimeSeconds": 0
+  },
+  "loreDescriptor": {
+    "caliber": "Powered melee edge or impact surface",
+    "propellant": "Disruption-field power cell",
+    "muzzleVelocityMps": 0,
+    "effectiveRangeKm": 0.002,
+    "loreEffectDescription": "Achillus Dreadspear is the selected primary armament for Contemptor-Achillus Dreadnought. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Adeptus Custodes. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "achillus-dreadspear-icon",
+  "artImagePath": "/assets/art/achillus_dreadspear.jpg"
+}
