@@ -1,0 +1,27 @@
+{
+  "id": "d6bf4bbf-954e-4fc3-9444-caa1746af5d9",
+  "slug": "sagitaur-beam-cannon",
+  "name": "Sagitaur Beam Cannon",
+  "type": "energy_volkite",
+  "faction": "leagues_of_votann",
+  "engineDamage": {
+    "baseDamage": 52,
+    "armorPenetration": 40,
+    "attacksPerSecond": 1,
+    "rangeMeters": 205,
+    "accuracyPercent": 80,
+    "projectileVelocityMps": 1100,
+    "burstCount": 1,
+    "reloadTimeSeconds": 2
+  },
+  "loreDescriptor": {
+    "caliber": "Thermal deflagration beam",
+    "propellant": "Ancient high-density power cell",
+    "muzzleVelocityMps": 299792458,
+    "effectiveRangeKm": 1,
+    "loreEffectDescription": "Sagitaur Beam Cannon is the selected primary armament for Sagitaur. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Leagues of Votann. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "sagitaur-beam-cannon-icon",
+  "artImagePath": "/assets/art/sagitaur_beam_cannon.jpg"
+}

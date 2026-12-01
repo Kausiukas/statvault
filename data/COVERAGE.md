@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `sagitaur` | leagues_of_votann | vehicle | sagitaur-beam-cannon |
 | `achillus-dreadnought` | adeptus_custodes | vehicle | achillus-dreadspear |
 | `mortifier` | adepta_sororitas | monstrous_creature | mortifier-heavy-bolters |
 | `piranha-skimmer` | tau_empire | fast_attack | piranha-fusion-blaster |
@@ -118,6 +119,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `sagitaur-beam-cannon` | leagues_of_votann | energy_volkite |
 | `achillus-dreadspear` | adeptus_custodes | melee_power |
 | `mortifier-heavy-bolters` | adepta_sororitas | ballistic_slug |
 | `piranha-fusion-blaster` | tau_empire | energy_melta |
@@ -224,6 +226,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `sagitaur-armor_durability` | `sagitaur` | armor_durability | Warhammer 40,000 Faction Index: Leagues of Votann |
 | `achillus-dreadnought-armor_durability` | `achillus-dreadnought` | armor_durability | Warhammer 40,000 Faction Index: Adeptus Custodes |
 | `mortifier-transhuman_dread` | `mortifier` | transhuman_dread | Warhammer 40,000 Faction Index: Adepta Sororitas |
 | `piranha-skimmer-velocity_discrepancy` | `piranha-skimmer` | velocity_discrepancy | Warhammer 40,000 Faction Index: T'au Empire |
@@ -362,7 +365,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 | heavy_support | 20 | — |
 | fast_attack | 22 | — |
 | monstrous_creature | 4 | — |
-| vehicle | 1 | — |
+| vehicle | 2 | — |
 | lord_of_war | 0 | — |
 
 ---
@@ -371,6 +374,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-01 | `sagitaur`, `sagitaur-beam-cannon`, `sagitaur-armor_durability` | statvault-wiki-agent |
 | 2026-11-30 | `achillus-dreadnought`, `achillus-dreadspear`, `achillus-dreadnought-armor_durability` | statvault-wiki-agent |
 | 2026-11-29 | `mortifier`, `mortifier-heavy-bolters`, `mortifier-transhuman_dread` | statvault-wiki-agent |
 | 2026-11-28 | `piranha-skimmer`, `piranha-fusion-blaster`, `piranha-skimmer-velocity_discrepancy` | statvault-wiki-agent |
