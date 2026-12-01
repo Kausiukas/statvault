@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "sagitaur-beam-cannon",
-  "tacticalDescription": "Provisional vehicle profile centred on Sagitaur Beam Cannon; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional vehicle profile centred on Sagitaur Beam Cannon; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/sagitaur_multiview_0.png",
+    "assets/art/sagitaur_multiview_1.png",
+    "assets/art/sagitaur_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/sagitaur_concept.png",
+  "artImagePath": "assets/art/sagitaur_concept.png"
 }
