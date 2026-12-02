@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "baleblast",
-  "tacticalDescription": "Provisional line infantry profile centred on Baleblast; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional line infantry profile centred on Baleblast; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/mandrakes_multiview_0.png",
+    "assets/art/mandrakes_multiview_1.png",
+    "assets/art/mandrakes_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/mandrakes_concept.png",
+  "artImagePath": "assets/art/mandrakes_concept.png"
 }
