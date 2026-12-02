@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `mandrakes` | drukhari | line_infantry | baleblast |
 | `sagitaur` | leagues_of_votann | vehicle | sagitaur-beam-cannon |
 | `achillus-dreadnought` | adeptus_custodes | vehicle | achillus-dreadspear |
 | `mortifier` | adepta_sororitas | monstrous_creature | mortifier-heavy-bolters |
@@ -119,6 +120,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `baleblast` | drukhari | warp_daemon |
 | `sagitaur-beam-cannon` | leagues_of_votann | energy_volkite |
 | `achillus-dreadspear` | adeptus_custodes | melee_power |
 | `mortifier-heavy-bolters` | adepta_sororitas | ballistic_slug |
@@ -226,6 +228,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `mandrakes-warp_corruption` | `mandrakes` | warp_corruption | Warhammer 40,000 Faction Index: Drukhari |
 | `sagitaur-armor_durability` | `sagitaur` | armor_durability | Warhammer 40,000 Faction Index: Leagues of Votann |
 | `achillus-dreadnought-armor_durability` | `achillus-dreadnought` | armor_durability | Warhammer 40,000 Faction Index: Adeptus Custodes |
 | `mortifier-transhuman_dread` | `mortifier` | transhuman_dread | Warhammer 40,000 Faction Index: Adepta Sororitas |
@@ -361,7 +364,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 | Role | Count | Example |
 |------|-------|---------|
 | shock_infantry | 26 | intercessor, kasrkin, ork-boyz, chaos-chosen |
-| line_infantry | 28 | cadian-shock-trooper |
+| line_infantry | 29 | cadian-shock-trooper |
 | heavy_support | 20 | — |
 | fast_attack | 22 | — |
 | monstrous_creature | 4 | — |
@@ -374,6 +377,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-02 | `mandrakes`, `baleblast`, `mandrakes-warp_corruption` | statvault-wiki-agent |
 | 2026-12-01 | `sagitaur`, `sagitaur-beam-cannon`, `sagitaur-armor_durability` | statvault-wiki-agent |
 | 2026-11-30 | `achillus-dreadnought`, `achillus-dreadspear`, `achillus-dreadnought-armor_durability` | statvault-wiki-agent |
 | 2026-11-29 | `mortifier`, `mortifier-heavy-bolters`, `mortifier-transhuman_dread` | statvault-wiki-agent |

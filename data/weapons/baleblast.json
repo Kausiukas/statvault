@@ -1,0 +1,27 @@
+{
+  "id": "aa622039-124d-4e79-9d49-e392f6db01a4",
+  "slug": "baleblast",
+  "name": "Baleblast",
+  "type": "warp_daemon",
+  "faction": "drukhari",
+  "engineDamage": {
+    "baseDamage": 64,
+    "armorPenetration": 60,
+    "attacksPerSecond": 1.35,
+    "rangeMeters": 24,
+    "accuracyPercent": 76,
+    "projectileVelocityMps": 260,
+    "burstCount": 1,
+    "reloadTimeSeconds": 1.8
+  },
+  "loreDescriptor": {
+    "caliber": "Warp-charged manifestation",
+    "propellant": "Immaterium resonance",
+    "muzzleVelocityMps": 0,
+    "effectiveRangeKm": 0.12,
+    "loreEffectDescription": "Baleblast is the selected primary armament for Mandrakes. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Drukhari. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "baleblast-icon",
+  "artImagePath": "/assets/art/baleblast.jpg"
+}
