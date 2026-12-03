@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "feeder-mandibles",
-  "tacticalDescription": "Provisional fast attack profile centred on Feeder Mandibles; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional fast attack profile centred on Feeder Mandibles; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/canoptek-scarabs_multiview_0.png",
+    "assets/art/canoptek-scarabs_multiview_1.png",
+    "assets/art/canoptek-scarabs_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/canoptek-scarabs_concept.png",
+  "artImagePath": "assets/art/canoptek-scarabs_concept.png"
 }
