@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "master-crafted-power-sword",
-  "tacticalDescription": "Provisional shock infantry profile centred on Master-Crafted Power Sword; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional shock infantry profile centred on Master-Crafted Power Sword; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/bladeguard-veterans_multiview_0.png",
+    "assets/art/bladeguard-veterans_multiview_1.png",
+    "assets/art/bladeguard-veterans_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/bladeguard-veterans_concept.png",
+  "artImagePath": "assets/art/bladeguard-veterans_concept.png"
 }

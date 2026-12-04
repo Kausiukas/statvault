@@ -23,5 +23,9 @@
     "citation": "Warhammer 40,000 Faction Index: Adeptus Astartes. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
   },
   "iconSlug": "master-crafted-power-sword-icon",
-  "artImagePath": "/assets/art/master_crafted_power_sword.jpg"
+  "artImagePath": "assets/art/master-crafted-power-sword_multiview_0.png",
+  "multiviewImages": [
+    "assets/art/master-crafted-power-sword_multiview_0.png",
+    "assets/art/master-crafted-power-sword_multiview_1.png"
+  ]
 }
