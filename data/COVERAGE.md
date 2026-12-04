@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `bladeguard-veterans` | adeptus_astartes | shock_infantry | master-crafted-power-sword |
 | `canoptek-scarabs` | necrons | fast_attack | feeder-mandibles |
 | `mandrakes` | drukhari | line_infantry | baleblast |
 | `sagitaur` | leagues_of_votann | vehicle | sagitaur-beam-cannon |
@@ -121,6 +122,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `master-crafted-power-sword` | adeptus_astartes | melee_power |
 | `feeder-mandibles` | necrons | energy_gauss |
 | `baleblast` | drukhari | warp_daemon |
 | `sagitaur-beam-cannon` | leagues_of_votann | energy_volkite |
@@ -230,6 +232,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `bladeguard-veterans-transhuman_dread` | `bladeguard-veterans` | transhuman_dread | Warhammer 40,000 Faction Index: Adeptus Astartes |
 | `canoptek-scarabs-velocity_discrepancy` | `canoptek-scarabs` | velocity_discrepancy | Warhammer 40,000 Faction Index: Necrons |
 | `mandrakes-warp_corruption` | `mandrakes` | warp_corruption | Warhammer 40,000 Faction Index: Drukhari |
 | `sagitaur-armor_durability` | `sagitaur` | armor_durability | Warhammer 40,000 Faction Index: Leagues of Votann |
@@ -366,7 +369,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Role | Count | Example |
 |------|-------|---------|
-| shock_infantry | 26 | intercessor, kasrkin, ork-boyz, chaos-chosen |
+| shock_infantry | 27 | intercessor, kasrkin, ork-boyz, chaos-chosen |
 | line_infantry | 29 | cadian-shock-trooper |
 | heavy_support | 20 | — |
 | fast_attack | 23 | — |
@@ -380,6 +383,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-04 | `bladeguard-veterans`, `master-crafted-power-sword`, `bladeguard-veterans-transhuman_dread` | statvault-wiki-agent |
 | 2026-12-03 | `canoptek-scarabs`, `feeder-mandibles`, `canoptek-scarabs-velocity_discrepancy` | statvault-wiki-agent |
 | 2026-12-02 | `mandrakes`, `baleblast`, `mandrakes-warp_corruption` | statvault-wiki-agent |
 | 2026-12-01 | `sagitaur`, `sagitaur-beam-cannon`, `sagitaur-armor_durability` | statvault-wiki-agent |
