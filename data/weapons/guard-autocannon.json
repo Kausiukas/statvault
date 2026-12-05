@@ -1,0 +1,27 @@
+{
+  "id": "6665a1bb-a1af-4c88-8be6-16353e25e4f9",
+  "slug": "guard-autocannon",
+  "name": "Imperial Guard Autocannon",
+  "type": "ballistic_slug",
+  "faction": "astra_militarum",
+  "engineDamage": {
+    "baseDamage": 34,
+    "armorPenetration": 24,
+    "attacksPerSecond": 1.5,
+    "rangeMeters": 190,
+    "accuracyPercent": 72,
+    "projectileVelocityMps": 700,
+    "burstCount": 2,
+    "reloadTimeSeconds": 1.8
+  },
+  "loreDescriptor": {
+    "caliber": "Solid, explosive or mass-reactive projectile",
+    "propellant": "Chemical or electromagnetic launch system",
+    "muzzleVelocityMps": 900,
+    "effectiveRangeKm": 0.9,
+    "loreEffectDescription": "Imperial Guard Autocannon is the selected primary armament for Heavy Weapons Squad. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Astra Militarum. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "guard-autocannon-icon",
+  "artImagePath": "/assets/art/guard_autocannon.jpg"
+}

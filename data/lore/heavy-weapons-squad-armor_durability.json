@@ -1,0 +1,18 @@
+{
+  "id": "4be7859a-bea7-4cda-8267-d640edfb3dc0",
+  "unitSlug": "heavy-weapons-squad",
+  "category": "armor_durability",
+  "citation": {
+    "title": "Warhammer 40,000 Faction Index: Astra Militarum",
+    "author": "Games Workshop",
+    "publisher": "Games Workshop",
+    "publicationYear": 2023,
+    "pageOrChapter": "Faction datasheet; exact page pending moderator verification"
+  },
+  "excerpt": "Editorial research note for Heavy Weapons Squad: this provisional annotation maps its battlefield identity and primary armament to a Warcore estimate. Verify the quantitative claims against the current official datasheet and a supporting narrative source before approval.",
+  "discrepancyFactor": 1.5,
+  "approvedByModerator": false,
+  "submittedAt": "2026-12-05T05:01:02.025Z",
+  "submittedBy": "statvault-wiki-agent",
+  "upvotes": 0
+}
