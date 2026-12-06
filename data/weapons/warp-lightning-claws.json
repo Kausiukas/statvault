@@ -1,0 +1,27 @@
+{
+  "id": "88c00226-595e-47fb-968f-3ceb1de75556",
+  "slug": "warp-lightning-claws",
+  "name": "Warp Lightning Claws",
+  "type": "warp_daemon",
+  "faction": "chaos_space_marines",
+  "engineDamage": {
+    "baseDamage": 64,
+    "armorPenetration": 60,
+    "attacksPerSecond": 1.35,
+    "rangeMeters": 24,
+    "accuracyPercent": 76,
+    "projectileVelocityMps": 260,
+    "burstCount": 1,
+    "reloadTimeSeconds": 1.8
+  },
+  "loreDescriptor": {
+    "caliber": "Warp-charged manifestation",
+    "propellant": "Immaterium resonance",
+    "muzzleVelocityMps": 0,
+    "effectiveRangeKm": 0.12,
+    "loreEffectDescription": "Warp Lightning Claws is the selected primary armament for Warp Talons. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Chaos Space Marines. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "warp-lightning-claws-icon",
+  "artImagePath": "/assets/art/warp_lightning_claws.jpg"
+}

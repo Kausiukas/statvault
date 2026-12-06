@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `warp-talons` | chaos_space_marines | fast_attack | warp-lightning-claws |
 | `heavy-weapons-squad` | astra_militarum | heavy_support | guard-autocannon |
 | `bladeguard-veterans` | adeptus_astartes | shock_infantry | master-crafted-power-sword |
 | `canoptek-scarabs` | necrons | fast_attack | feeder-mandibles |
@@ -123,6 +124,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `warp-lightning-claws` | chaos_space_marines | warp_daemon |
 | `guard-autocannon` | astra_militarum | ballistic_slug |
 | `master-crafted-power-sword` | adeptus_astartes | melee_power |
 | `feeder-mandibles` | necrons | energy_gauss |
@@ -234,6 +236,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `warp-talons-warp_corruption` | `warp-talons` | warp_corruption | Warhammer 40,000 Faction Index: Chaos Space Marines |
 | `heavy-weapons-squad-armor_durability` | `heavy-weapons-squad` | armor_durability | Warhammer 40,000 Faction Index: Astra Militarum |
 | `bladeguard-veterans-transhuman_dread` | `bladeguard-veterans` | transhuman_dread | Warhammer 40,000 Faction Index: Adeptus Astartes |
 | `canoptek-scarabs-velocity_discrepancy` | `canoptek-scarabs` | velocity_discrepancy | Warhammer 40,000 Faction Index: Necrons |
@@ -375,7 +378,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 | shock_infantry | 27 | intercessor, kasrkin, ork-boyz, chaos-chosen |
 | line_infantry | 29 | cadian-shock-trooper |
 | heavy_support | 21 | — |
-| fast_attack | 23 | — |
+| fast_attack | 24 | — |
 | monstrous_creature | 4 | — |
 | vehicle | 2 | — |
 | lord_of_war | 0 | — |
@@ -386,6 +389,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-06 | `warp-talons`, `warp-lightning-claws`, `warp-talons-warp_corruption` | statvault-wiki-agent |
 | 2026-12-05 | `heavy-weapons-squad`, `guard-autocannon`, `heavy-weapons-squad-armor_durability` | statvault-wiki-agent |
 | 2026-12-04 | `bladeguard-veterans`, `master-crafted-power-sword`, `bladeguard-veterans-transhuman_dread` | statvault-wiki-agent |
 | 2026-12-03 | `canoptek-scarabs`, `feeder-mandibles`, `canoptek-scarabs-velocity_discrepancy` | statvault-wiki-agent |
