@@ -34,15 +34,15 @@
 <!-- FEATURED_HEADER_START -->
 <div align="center">
 
-## 🌟 Daily Featured Dataslate: Heavy Weapons Squad
+## 🌟 Daily Featured Dataslate: Warp Talons
 *Autonomous Ingestion Pipeline — Canonical Lore Research, Multi-View Asset Suite & Battlefield Concept Art*
 
 <table>
   <tr>
     <td align="center">
-      <img src="assets/art/heavy-weapons-squad_concept.png" alt="Heavy Weapons Squad in Action" width="100%" style="border-radius: 8px;" />
+      <img src="assets/art/warp-talons_concept.png" alt="Warp Talons in Action" width="100%" style="border-radius: 8px;" />
       <br/>
-      <sub><b>⚔️ Tactical Reconnaissance Visual:</b> <i>Heavy Weapons Squad deployed in active battlefield engagement</i></sub>
+      <sub><b>⚔️ Tactical Reconnaissance Visual:</b> <i>Warp Talons deployed in active battlefield engagement</i></sub>
     </td>
   </tr>
 </table>
@@ -50,25 +50,25 @@
 <table>
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/art/heavy-weapons-squad_multiview_0.png" alt="Heavy Weapons Squad" width="100%" style="border-radius: 8px; max-height: 320px; object-fit: contain;" />
+      <img src="assets/art/warp-talons_multiview_0.png" alt="Warp Talons" width="100%" style="border-radius: 8px; max-height: 320px; object-fit: contain;" />
       <br/>
       <sub><b>StatVault Asset:</b> Primary Tactical Profile</sub>
     </td>
     <td width="62%" valign="top">
-      <h3><b>Heavy Weapons Squad</b></h3>
+      <h3><b>Warp Talons</b></h3>
       <p>
-        <img src="https://img.shields.io/badge/Faction-ASTRA%20MILITARUM-446633?style=flat-square" />
-        <img src="https://img.shields.io/badge/Role-HEAVY%20SUPPORT-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/Engine_Cost-900%20pts-gold?style=flat-square" />
+        <img src="https://img.shields.io/badge/Faction-CHAOS%20SPACE%20MARINES-cc2222?style=flat-square" />
+        <img src="https://img.shields.io/badge/Role-FAST%20ATTACK-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/Engine_Cost-820%20pts-gold?style=flat-square" />
       </p>
       <p><b>📖 Tactical Analysis:</b><br/>
-      <i>"Provisional heavy support profile centred on Imperial Guard Autocannon; retain as unapproved until detailed balance and source review."</i></p>
+      <i>"Provisional fast attack profile centred on Warp Lightning Claws; retain as unapproved until detailed balance and source review."</i></p>
       <p><b>⚡ Dual-Lens Engine vs Lore Balance:</b><br/>
-      • <b>Lore Armor Protection:</b> 65mm RHAe<br/>
-      • <b>In-Engine Durability:</b> 1500 HP (Armor Rating: 55)<br/>
-      • <b>RTS Tactical Speed:</b> 7.4 mph (11.9 km/h)<br/>
-      • <b>Primary Armament:</b> Imperial Guard Autocannon (AP: 24, Base Dmg: 34)<br/>
-      • <b>Lore Phenomenon:</b> Heavy Weapons Squad is a Astra Militarum heavy support formation queued for corpus expansion. Temporary static backlog seed; quantitative va...</p>
+      • <b>Lore Armor Protection:</b> 268mm RHAe<br/>
+      • <b>In-Engine Durability:</b> 1100 HP (Armor Rating: 110)<br/>
+      • <b>RTS Tactical Speed:</b> 17.9 mph (28.8 km/h)<br/>
+      • <b>Primary Armament:</b> Warp Lightning Claws (AP: 60, Base Dmg: 64)<br/>
+      • <b>Lore Phenomenon:</b> Warp Talons is a Chaos Space Marines fast attack formation queued for corpus expansion. Temporary static backlog seed; quantitative values r...</p>
     </td>
   </tr>
 </table>
@@ -78,25 +78,25 @@
     <th colspan="3" align="center">🧬 Unit Orthographic Multi-View (3 Angles)</th>
   </tr>
   <tr>
-    <td width="33%" align="center"><sub><b>Front Profile (0°)</b></sub><br/><br/><a href="assets/art/heavy-weapons-squad_multiview_0.png"><img src="assets/art/heavy-weapons-squad_multiview_0.png" width="150" alt="Front Profile" /></a></td>
-    <td width="33%" align="center"><sub><b>Flank Profile (90°)</b></sub><br/><br/><a href="assets/art/heavy-weapons-squad_multiview_1.png"><img src="assets/art/heavy-weapons-squad_multiview_1.png" width="150" alt="Flank Profile" /></a></td>
-    <td width="33%" align="center"><sub><b>Dorsal Profile (180°)</b></sub><br/><br/><a href="assets/art/heavy-weapons-squad_multiview_2.png"><img src="assets/art/heavy-weapons-squad_multiview_2.png" width="150" alt="Dorsal Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Front Profile (0°)</b></sub><br/><br/><a href="assets/art/warp-talons_multiview_0.png"><img src="assets/art/warp-talons_multiview_0.png" width="150" alt="Front Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Flank Profile (90°)</b></sub><br/><br/><a href="assets/art/warp-talons_multiview_1.png"><img src="assets/art/warp-talons_multiview_1.png" width="150" alt="Flank Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Dorsal Profile (180°)</b></sub><br/><br/><a href="assets/art/warp-talons_multiview_2.png"><img src="assets/art/warp-talons_multiview_2.png" width="150" alt="Dorsal Profile" /></a></td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <th colspan="3" align="center">⚔️ Primary Armament Multi-View: Imperial Guard Autocannon</th>
+    <th colspan="3" align="center">⚔️ Primary Armament Multi-View: Warp Lightning Claws</th>
   </tr>
   <tr>
-    <td width="33%" align="center"><sub><b>Lateral Aspect</b></sub><br/><br/><a href="assets/art/guard-autocannon_multiview_0.png"><img src="assets/art/guard-autocannon_multiview_0.png" width="90" alt="Weapon View 1" /></a></td>
-    <td width="33%" align="center"><sub><b>Dorsal Aspect</b></sub><br/><br/><a href="assets/art/guard-autocannon_multiview_1.png"><img src="assets/art/guard-autocannon_multiview_1.png" width="90" alt="Weapon View 2" /></a></td>
-    <td width="33%" align="center"><sub><b>Cutting/Barrel Aspect</b></sub><br/><br/><a href="assets/art/guard-autocannon_multiview_2.png"><img src="assets/art/guard-autocannon_multiview_2.png" width="90" alt="Weapon View 3" /></a></td>
+    <td width="33%" align="center"><sub><b>Lateral Aspect</b></sub><br/><br/><a href="assets/art/warp-lightning-claws_multiview_0.png"><img src="assets/art/warp-lightning-claws_multiview_0.png" width="90" alt="Weapon View 1" /></a></td>
+    <td width="33%" align="center"><sub><b>Dorsal Aspect</b></sub><br/><br/><a href="assets/art/warp-lightning-claws_multiview_1.png"><img src="assets/art/warp-lightning-claws_multiview_1.png" width="90" alt="Weapon View 2" /></a></td>
+    <td width="33%" align="center"><sub><b>Cutting/Barrel Aspect</b></sub><br/><br/><a href="assets/art/warp-lightning-claws_multiview_2.png"><img src="assets/art/warp-lightning-claws_multiview_2.png" width="90" alt="Weapon View 3" /></a></td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="data/units/heavy-weapons-squad.json"><b>📄 Inspect Unit Dataslate (.json)</b></a> • <a href="data/weapons/guard-autocannon.json"><b>💥 Weapon Specs (.json)</b></a>
+  <a href="data/units/warp-talons.json"><b>📄 Inspect Unit Dataslate (.json)</b></a> • <a href="data/weapons/warp-lightning-claws.json"><b>💥 Weapon Specs (.json)</b></a>
 </p>
 
 </div>
