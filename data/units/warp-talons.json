@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "warp-lightning-claws",
-  "tacticalDescription": "Provisional fast attack profile centred on Warp Lightning Claws; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional fast attack profile centred on Warp Lightning Claws; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/warp-talons_multiview_0.png",
+    "assets/art/warp-talons_multiview_1.png",
+    "assets/art/warp-talons_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/warp-talons_concept.png",
+  "artImagePath": "assets/art/warp-talons_concept.png"
 }
