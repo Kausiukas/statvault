@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "rokkit-launcha",
-  "tacticalDescription": "Provisional heavy support profile centred on Rokkit Launcha; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional heavy support profile centred on Rokkit Launcha; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/tankbustas_multiview_0.png",
+    "assets/art/tankbustas_multiview_1.png",
+    "assets/art/tankbustas_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/tankbustas_concept.png",
+  "artImagePath": "assets/art/tankbustas_concept.png"
 }

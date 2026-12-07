@@ -23,5 +23,10 @@
     "citation": "Warhammer 40,000 Faction Index: Orks. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
   },
   "iconSlug": "rokkit-launcha-icon",
-  "artImagePath": "/assets/art/rokkit_launcha.jpg"
+  "artImagePath": "assets/art/rokkit-launcha_multiview_0.png",
+  "multiviewImages": [
+    "assets/art/rokkit-launcha_multiview_0.png",
+    "assets/art/rokkit-launcha_multiview_1.png",
+    "assets/art/rokkit-launcha_multiview_2.png"
+  ]
 }
