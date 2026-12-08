@@ -34,15 +34,15 @@
 <!-- FEATURED_HEADER_START -->
 <div align="center">
 
-## 🌟 Daily Featured Dataslate: Tankbustas
+## 🌟 Daily Featured Dataslate: Wraithblades
 *Autonomous Ingestion Pipeline — Canonical Lore Research, Multi-View Asset Suite & Battlefield Concept Art*
 
 <table>
   <tr>
     <td align="center">
-      <img src="assets/art/tankbustas_concept.png" alt="Tankbustas in Action" width="100%" style="border-radius: 8px;" />
+      <img src="assets/art/wraithblades_concept.png" alt="Wraithblades in Action" width="100%" style="border-radius: 8px;" />
       <br/>
-      <sub><b>⚔️ Tactical Reconnaissance Visual:</b> <i>Tankbustas deployed in active battlefield engagement</i></sub>
+      <sub><b>⚔️ Tactical Reconnaissance Visual:</b> <i>Wraithblades deployed in active battlefield engagement</i></sub>
     </td>
   </tr>
 </table>
@@ -50,25 +50,25 @@
 <table>
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/art/tankbustas_multiview_0.png" alt="Tankbustas" width="100%" style="border-radius: 8px; max-height: 320px; object-fit: contain;" />
+      <img src="assets/art/wraithblades_multiview_0.png" alt="Wraithblades" width="100%" style="border-radius: 8px; max-height: 320px; object-fit: contain;" />
       <br/>
       <sub><b>StatVault Asset:</b> Primary Tactical Profile</sub>
     </td>
     <td width="62%" valign="top">
-      <h3><b>Tankbustas</b></h3>
+      <h3><b>Wraithblades</b></h3>
       <p>
-        <img src="https://img.shields.io/badge/Faction-ORKS-228822?style=flat-square" />
-        <img src="https://img.shields.io/badge/Role-HEAVY%20SUPPORT-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/Engine_Cost-900%20pts-gold?style=flat-square" />
+        <img src="https://img.shields.io/badge/Faction-AELDARI-00cccc?style=flat-square" />
+        <img src="https://img.shields.io/badge/Role-SHOCK%20INFANTRY-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/Engine_Cost-780%20pts-gold?style=flat-square" />
       </p>
       <p><b>📖 Tactical Analysis:</b><br/>
-      <i>"Provisional heavy support profile centred on Rokkit Launcha; retain as unapproved until detailed balance and source review."</i></p>
+      <i>"Provisional shock infantry profile centred on Ghostsword; retain as unapproved until detailed balance and source review."</i></p>
       <p><b>⚡ Dual-Lens Engine vs Lore Balance:</b><br/>
-      • <b>Lore Armor Protection:</b> 85mm RHAe<br/>
-      • <b>In-Engine Durability:</b> 1500 HP (Armor Rating: 65)<br/>
-      • <b>RTS Tactical Speed:</b> 8.5 mph (13.7 km/h)<br/>
-      • <b>Primary Armament:</b> Rokkit Launcha (AP: 62, Base Dmg: 76)<br/>
-      • <b>Lore Phenomenon:</b> Tankbustas is a Orks heavy support formation queued for corpus expansion. Temporary static backlog seed; quantitative values require source-...</p>
+      • <b>Lore Armor Protection:</b> 95mm RHAe<br/>
+      • <b>In-Engine Durability:</b> 1200 HP (Armor Rating: 60)<br/>
+      • <b>RTS Tactical Speed:</b> 14.5 mph (23.4 km/h)<br/>
+      • <b>Primary Armament:</b> Ghostsword (AP: 55, Base Dmg: 58)<br/>
+      • <b>Lore Phenomenon:</b> Wraithblades is a Aeldari shock infantry formation queued for corpus expansion. Temporary static backlog seed; quantitative values require s...</p>
     </td>
   </tr>
 </table>
@@ -78,25 +78,14 @@
     <th colspan="3" align="center">🧬 Unit Orthographic Multi-View (3 Angles)</th>
   </tr>
   <tr>
-    <td width="33%" align="center"><sub><b>Front Profile (0°)</b></sub><br/><br/><a href="assets/art/tankbustas_multiview_0.png"><img src="assets/art/tankbustas_multiview_0.png" width="150" alt="Front Profile" /></a></td>
-    <td width="33%" align="center"><sub><b>Flank Profile (90°)</b></sub><br/><br/><a href="assets/art/tankbustas_multiview_1.png"><img src="assets/art/tankbustas_multiview_1.png" width="150" alt="Flank Profile" /></a></td>
-    <td width="33%" align="center"><sub><b>Dorsal Profile (180°)</b></sub><br/><br/><a href="assets/art/tankbustas_multiview_2.png"><img src="assets/art/tankbustas_multiview_2.png" width="150" alt="Dorsal Profile" /></a></td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <th colspan="3" align="center">⚔️ Primary Armament Multi-View: Rokkit Launcha</th>
-  </tr>
-  <tr>
-    <td width="33%" align="center"><sub><b>Lateral Aspect</b></sub><br/><br/><a href="assets/art/rokkit-launcha_multiview_0.png"><img src="assets/art/rokkit-launcha_multiview_0.png" width="90" alt="Weapon View 1" /></a></td>
-    <td width="33%" align="center"><sub><b>Dorsal Aspect</b></sub><br/><br/><a href="assets/art/rokkit-launcha_multiview_1.png"><img src="assets/art/rokkit-launcha_multiview_1.png" width="90" alt="Weapon View 2" /></a></td>
-    <td width="33%" align="center"><sub><b>Cutting/Barrel Aspect</b></sub><br/><br/><a href="assets/art/rokkit-launcha_multiview_2.png"><img src="assets/art/rokkit-launcha_multiview_2.png" width="90" alt="Weapon View 3" /></a></td>
+    <td width="33%" align="center"><sub><b>Front Profile (0°)</b></sub><br/><br/><a href="assets/art/wraithblades_multiview_0.png"><img src="assets/art/wraithblades_multiview_0.png" width="150" alt="Front Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Flank Profile (90°)</b></sub><br/><br/><a href="assets/art/wraithblades_multiview_1.png"><img src="assets/art/wraithblades_multiview_1.png" width="150" alt="Flank Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Dorsal Profile (180°)</b></sub><br/><br/><a href="assets/art/wraithblades_multiview_2.png"><img src="assets/art/wraithblades_multiview_2.png" width="150" alt="Dorsal Profile" /></a></td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="data/units/tankbustas.json"><b>📄 Inspect Unit Dataslate (.json)</b></a> • <a href="data/weapons/rokkit-launcha.json"><b>💥 Weapon Specs (.json)</b></a>
+  <a href="data/units/wraithblades.json"><b>📄 Inspect Unit Dataslate (.json)</b></a> • <a href="data/weapons/ghostsword.json"><b>💥 Weapon Specs (.json)</b></a>
 </p>
 
 </div>
