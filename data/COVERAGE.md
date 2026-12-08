@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `wraithblades` | aeldari | shock_infantry | ghostsword |
 | `tankbustas` | orks | heavy_support | rokkit-launcha |
 | `warp-talons` | chaos_space_marines | fast_attack | warp-lightning-claws |
 | `heavy-weapons-squad` | astra_militarum | heavy_support | guard-autocannon |
@@ -125,6 +126,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `ghostsword` | aeldari | melee_power |
 | `rokkit-launcha` | orks | explosive_missile |
 | `warp-lightning-claws` | chaos_space_marines | warp_daemon |
 | `guard-autocannon` | astra_militarum | ballistic_slug |
@@ -238,6 +240,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `wraithblades-transhuman_dread` | `wraithblades` | transhuman_dread | Warhammer 40,000 Faction Index: Aeldari |
 | `tankbustas-armor_durability` | `tankbustas` | armor_durability | Warhammer 40,000 Faction Index: Orks |
 | `warp-talons-warp_corruption` | `warp-talons` | warp_corruption | Warhammer 40,000 Faction Index: Chaos Space Marines |
 | `heavy-weapons-squad-armor_durability` | `heavy-weapons-squad` | armor_durability | Warhammer 40,000 Faction Index: Astra Militarum |
@@ -378,7 +381,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Role | Count | Example |
 |------|-------|---------|
-| shock_infantry | 27 | intercessor, kasrkin, ork-boyz, chaos-chosen |
+| shock_infantry | 28 | intercessor, kasrkin, ork-boyz, chaos-chosen |
 | line_infantry | 29 | cadian-shock-trooper |
 | heavy_support | 22 | — |
 | fast_attack | 24 | — |
@@ -392,6 +395,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-08 | `wraithblades`, `ghostsword`, `wraithblades-transhuman_dread` | statvault-wiki-agent |
 | 2026-12-07 | `tankbustas`, `rokkit-launcha`, `tankbustas-armor_durability` | statvault-wiki-agent |
 | 2026-12-06 | `warp-talons`, `warp-lightning-claws`, `warp-talons-warp_corruption` | statvault-wiki-agent |
 | 2026-12-05 | `heavy-weapons-squad`, `guard-autocannon`, `heavy-weapons-squad-armor_durability` | statvault-wiki-agent |
