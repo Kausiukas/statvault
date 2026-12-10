@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "hammerhead-railgun",
-  "tacticalDescription": "Provisional vehicle profile centred on Hammerhead Railgun; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional vehicle profile centred on Hammerhead Railgun; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/hammerhead-gunship_multiview_0.png",
+    "assets/art/hammerhead-gunship_multiview_1.png",
+    "assets/art/hammerhead-gunship_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/hammerhead-gunship_concept.png",
+  "artImagePath": "assets/art/hammerhead-gunship_concept.png"
 }

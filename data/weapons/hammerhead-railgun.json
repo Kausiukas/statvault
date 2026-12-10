@@ -23,5 +23,10 @@
     "citation": "Warhammer 40,000 Faction Index: T'au Empire. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
   },
   "iconSlug": "hammerhead-railgun-icon",
-  "artImagePath": "/assets/art/hammerhead_railgun.jpg"
+  "artImagePath": "assets/art/hammerhead-railgun_multiview_0.png",
+  "multiviewImages": [
+    "assets/art/hammerhead-railgun_multiview_0.png",
+    "assets/art/hammerhead-railgun_multiview_1.png",
+    "assets/art/hammerhead-railgun_multiview_2.png"
+  ]
 }
