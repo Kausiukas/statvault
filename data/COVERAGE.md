@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `hammerhead-gunship` | tau_empire | vehicle | hammerhead-railgun |
 | `lictor` | tyranids | shock_infantry | lictor-flesh-hooks |
 | `wraithblades` | aeldari | shock_infantry | ghostsword |
 | `tankbustas` | orks | heavy_support | rokkit-launcha |
@@ -127,6 +128,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `hammerhead-railgun` | tau_empire | energy_pulse |
 | `lictor-flesh-hooks` | tyranids | bio_weapon |
 | `ghostsword` | aeldari | melee_power |
 | `rokkit-launcha` | orks | explosive_missile |
@@ -242,6 +244,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `hammerhead-gunship-armor_durability` | `hammerhead-gunship` | armor_durability | Warhammer 40,000 Faction Index: T'au Empire |
 | `lictor-transhuman_dread` | `lictor` | transhuman_dread | Warhammer 40,000 Faction Index: Tyranids |
 | `wraithblades-transhuman_dread` | `wraithblades` | transhuman_dread | Warhammer 40,000 Faction Index: Aeldari |
 | `tankbustas-armor_durability` | `tankbustas` | armor_durability | Warhammer 40,000 Faction Index: Orks |
@@ -389,7 +392,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 | heavy_support | 22 | — |
 | fast_attack | 24 | — |
 | monstrous_creature | 4 | — |
-| vehicle | 2 | — |
+| vehicle | 3 | — |
 | lord_of_war | 0 | — |
 
 ---
@@ -398,6 +401,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-10 | `hammerhead-gunship`, `hammerhead-railgun`, `hammerhead-gunship-armor_durability` | statvault-wiki-agent |
 | 2026-12-09 | `lictor`, `lictor-flesh-hooks`, `lictor-transhuman_dread` | statvault-wiki-agent |
 | 2026-12-08 | `wraithblades`, `ghostsword`, `wraithblades-transhuman_dread` | statvault-wiki-agent |
 | 2026-12-07 | `tankbustas`, `rokkit-launcha`, `tankbustas-armor_durability` | statvault-wiki-agent |

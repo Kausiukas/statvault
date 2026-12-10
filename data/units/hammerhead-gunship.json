@@ -1,0 +1,64 @@
+{
+  "id": "15106fcb-87dc-4bcb-a1c8-6bb5ae905ed4",
+  "slug": "hammerhead-gunship",
+  "name": "Hammerhead Gunship",
+  "faction": "tau_empire",
+  "subFaction": "T'au Empire",
+  "role": "vehicle",
+  "engineStats": {
+    "hitPoints": 4200,
+    "modelCount": 1,
+    "armor": 110,
+    "speedMps": 5.3,
+    "chargeSpeedMps": 6.6,
+    "acceleration": 4,
+    "massKgPerModel": 3000,
+    "leadership": 72,
+    "baseCostPoints": 1450,
+    "collisionRadiusM": 2.8
+  },
+  "loreStats": {
+    "reactionTimeMs": 140,
+    "sprintSpeedMps": 9.2,
+    "sprintSpeedMph": 20.6,
+    "dreadAuraRadiusM": 0,
+    "dreadShockFactor": 0,
+    "armorComposition": "Bonded nanocrystalline combat armour",
+    "armorEquivalentRHAmm": 188,
+    "combatStaminaHours": 12,
+    "citation": "Warhammer 40,000 Faction Index: T'au Empire. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "loreSummary": "Hammerhead Gunship is a T'au Empire vehicle formation queued for corpus expansion. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "asset3d": {
+    "optimizedGlbPath": "/models/hammerhead-gunship.opt.glb",
+    "dracoCompressionRatio": 0.91,
+    "vramFootprintMb": 7.2,
+    "polyCount": 20000,
+    "textureResolution": "2048x2048",
+    "ktx2Formats": [
+      "BC7",
+      "ASTC",
+      "ETC1S"
+    ]
+  },
+  "upiScores": {
+    "inEngine": {
+      "ehp": 100,
+      "mobility": 47,
+      "burstDmg": 12,
+      "sustainedDps": 15,
+      "utility": 32,
+      "mass": 100
+    },
+    "loreCanon": {
+      "ehp": 100,
+      "mobility": 86,
+      "burstDmg": 16,
+      "sustainedDps": 20,
+      "utility": 32,
+      "mass": 100
+    }
+  },
+  "primaryWeaponSlug": "hammerhead-railgun",
+  "tacticalDescription": "Provisional vehicle profile centred on Hammerhead Railgun; retain as unapproved until detailed balance and source review."
+}
