@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "twin-penitent-buzz-blades",
-  "tacticalDescription": "Provisional monstrous creature profile centred on Twin Penitent Buzz-Blades; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional monstrous creature profile centred on Twin Penitent Buzz-Blades; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/penitent-engine_multiview_0.png",
+    "assets/art/penitent-engine_multiview_1.png",
+    "assets/art/penitent-engine_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/penitent-engine_concept.png",
+  "artImagePath": "assets/art/penitent-engine_concept.png"
 }
