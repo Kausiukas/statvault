@@ -23,5 +23,9 @@
     "citation": "Warhammer 40,000 Faction Index: Adeptus Custodes. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
   },
   "iconSlug": "galatus-warblade-icon",
-  "artImagePath": "/assets/art/galatus_warblade.jpg"
+  "artImagePath": "assets/art/galatus-warblade_multiview_0.png",
+  "multiviewImages": [
+    "assets/art/galatus-warblade_multiview_0.png",
+    "assets/art/galatus-warblade_multiview_1.png"
+  ]
 }
