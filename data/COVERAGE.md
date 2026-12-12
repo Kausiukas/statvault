@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `galatus-dreadnought` | adeptus_custodes | vehicle | galatus-warblade |
 | `penitent-engine` | adepta_sororitas | monstrous_creature | twin-penitent-buzz-blades |
 | `hammerhead-gunship` | tau_empire | vehicle | hammerhead-railgun |
 | `lictor` | tyranids | shock_infantry | lictor-flesh-hooks |
@@ -129,6 +130,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `galatus-warblade` | adeptus_custodes | melee_power |
 | `twin-penitent-buzz-blades` | adepta_sororitas | melee_chain |
 | `hammerhead-railgun` | tau_empire | energy_pulse |
 | `lictor-flesh-hooks` | tyranids | bio_weapon |
@@ -246,6 +248,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `galatus-dreadnought-armor_durability` | `galatus-dreadnought` | armor_durability | Warhammer 40,000 Faction Index: Adeptus Custodes |
 | `penitent-engine-transhuman_dread` | `penitent-engine` | transhuman_dread | Warhammer 40,000 Faction Index: Adepta Sororitas |
 | `hammerhead-gunship-armor_durability` | `hammerhead-gunship` | armor_durability | Warhammer 40,000 Faction Index: T'au Empire |
 | `lictor-transhuman_dread` | `lictor` | transhuman_dread | Warhammer 40,000 Faction Index: Tyranids |
@@ -395,7 +398,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 | heavy_support | 22 | — |
 | fast_attack | 24 | — |
 | monstrous_creature | 5 | — |
-| vehicle | 3 | — |
+| vehicle | 4 | — |
 | lord_of_war | 0 | — |
 
 ---
@@ -404,6 +407,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-12 | `galatus-dreadnought`, `galatus-warblade`, `galatus-dreadnought-armor_durability` | statvault-wiki-agent |
 | 2026-12-11 | `penitent-engine`, `twin-penitent-buzz-blades`, `penitent-engine-transhuman_dread` | statvault-wiki-agent |
 | 2026-12-10 | `hammerhead-gunship`, `hammerhead-railgun`, `hammerhead-gunship-armor_durability` | statvault-wiki-agent |
 | 2026-12-09 | `lictor`, `lictor-flesh-hooks`, `lictor-transhuman_dread` | statvault-wiki-agent |
