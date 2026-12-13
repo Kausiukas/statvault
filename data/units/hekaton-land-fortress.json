@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "heavy-magna-rail-cannon",
-  "tacticalDescription": "Provisional lord of war profile centred on Heavy Magna-Rail Cannon; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional lord of war profile centred on Heavy Magna-Rail Cannon; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/hekaton-land-fortress_multiview_0.png",
+    "assets/art/hekaton-land-fortress_multiview_1.png",
+    "assets/art/hekaton-land-fortress_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/hekaton-land-fortress_concept.png",
+  "artImagePath": "assets/art/hekaton-land-fortress_concept.png"
 }

@@ -23,5 +23,9 @@
     "citation": "Warhammer 40,000 Faction Index: Leagues of Votann. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
   },
   "iconSlug": "heavy-magna-rail-cannon-icon",
-  "artImagePath": "/assets/art/heavy_magna_rail_cannon.jpg"
+  "artImagePath": "assets/art/heavy-magna-rail-cannon_multiview_0.png",
+  "multiviewImages": [
+    "assets/art/heavy-magna-rail-cannon_multiview_0.png",
+    "assets/art/heavy-magna-rail-cannon_multiview_1.png"
+  ]
 }
