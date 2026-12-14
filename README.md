@@ -34,15 +34,15 @@
 <!-- FEATURED_HEADER_START -->
 <div align="center">
 
-## 🌟 Daily Featured Dataslate: Hekaton Land Fortress
+## 🌟 Daily Featured Dataslate: Talos Pain Engine
 *Autonomous Ingestion Pipeline — Canonical Lore Research, Multi-View Asset Suite & Battlefield Concept Art*
 
 <table>
   <tr>
     <td align="center">
-      <img src="assets/art/hekaton-land-fortress_concept.png" alt="Hekaton Land Fortress in Action" width="100%" style="border-radius: 8px;" />
+      <img src="assets/art/talos-pain-engine_concept.png" alt="Talos Pain Engine in Action" width="100%" style="border-radius: 8px;" />
       <br/>
-      <sub><b>⚔️ Tactical Reconnaissance Visual:</b> <i>Hekaton Land Fortress deployed in active battlefield engagement</i></sub>
+      <sub><b>⚔️ Tactical Reconnaissance Visual:</b> <i>Talos Pain Engine deployed in active battlefield engagement</i></sub>
     </td>
   </tr>
 </table>
@@ -50,25 +50,25 @@
 <table>
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/art/hekaton-land-fortress_multiview_0.png" alt="Hekaton Land Fortress" width="100%" style="border-radius: 8px; max-height: 320px; object-fit: contain;" />
+      <img src="assets/art/talos-pain-engine_multiview_0.png" alt="Talos Pain Engine" width="100%" style="border-radius: 8px; max-height: 320px; object-fit: contain;" />
       <br/>
       <sub><b>StatVault Asset:</b> Primary Tactical Profile</sub>
     </td>
     <td width="62%" valign="top">
-      <h3><b>Hekaton Land Fortress</b></h3>
+      <h3><b>Talos Pain Engine</b></h3>
       <p>
-        <img src="https://img.shields.io/badge/Faction-LEAGUES%20OF%20VOTANN-555555?style=flat-square" />
-        <img src="https://img.shields.io/badge/Role-LORD%20OF%20WAR-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/Engine_Cost-2600%20pts-gold?style=flat-square" />
+        <img src="https://img.shields.io/badge/Faction-DRUKHARI-555555?style=flat-square" />
+        <img src="https://img.shields.io/badge/Role-MONSTROUS%20CREATURE-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/Engine_Cost-1250%20pts-gold?style=flat-square" />
       </p>
       <p><b>📖 Tactical Analysis:</b><br/>
-      <i>"Provisional lord of war profile centred on Heavy Magna-Rail Cannon; retain as unapproved until detailed balance and source review."</i></p>
+      <i>"Provisional monstrous creature profile centred on Macro-Scalpel; retain as unapproved until detailed balance and source review."</i></p>
       <p><b>⚡ Dual-Lens Engine vs Lore Balance:</b><br/>
-      • <b>Lore Armor Protection:</b> 275mm RHAe<br/>
-      • <b>In-Engine Durability:</b> 6500 HP (Armor Rating: 155)<br/>
-      • <b>RTS Tactical Speed:</b> 6.7 mph (10.8 km/h)<br/>
-      • <b>Primary Armament:</b> Heavy Magna-Rail Cannon (AP: 48, Base Dmg: 46)<br/>
-      • <b>Lore Phenomenon:</b> Hekaton Land Fortress is a Leagues of Votann lord of war formation queued for corpus expansion. Temporary static backlog seed; quantitative ...</p>
+      • <b>Lore Armor Protection:</b> 128mm RHAe<br/>
+      • <b>In-Engine Durability:</b> 3200 HP (Armor Rating: 83)<br/>
+      • <b>RTS Tactical Speed:</b> 13.2 mph (21.2 km/h)<br/>
+      • <b>Primary Armament:</b> Macro-Scalpel (AP: 55, Base Dmg: 58)<br/>
+      • <b>Lore Phenomenon:</b> Talos Pain Engine is a Drukhari monstrous creature formation queued for corpus expansion. Temporary static backlog seed; quantitative values...</p>
     </td>
   </tr>
 </table>
@@ -78,14 +78,25 @@
     <th colspan="3" align="center">🧬 Unit Orthographic Multi-View (3 Angles)</th>
   </tr>
   <tr>
-    <td width="33%" align="center"><sub><b>Front Profile (0°)</b></sub><br/><br/><a href="assets/art/hekaton-land-fortress_multiview_0.png"><img src="assets/art/hekaton-land-fortress_multiview_0.png" width="150" alt="Front Profile" /></a></td>
-    <td width="33%" align="center"><sub><b>Flank Profile (90°)</b></sub><br/><br/><a href="assets/art/hekaton-land-fortress_multiview_1.png"><img src="assets/art/hekaton-land-fortress_multiview_1.png" width="150" alt="Flank Profile" /></a></td>
-    <td width="33%" align="center"><sub><b>Dorsal Profile (180°)</b></sub><br/><br/><a href="assets/art/hekaton-land-fortress_multiview_2.png"><img src="assets/art/hekaton-land-fortress_multiview_2.png" width="150" alt="Dorsal Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Front Profile (0°)</b></sub><br/><br/><a href="assets/art/talos-pain-engine_multiview_0.png"><img src="assets/art/talos-pain-engine_multiview_0.png" width="150" alt="Front Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Flank Profile (90°)</b></sub><br/><br/><a href="assets/art/talos-pain-engine_multiview_1.png"><img src="assets/art/talos-pain-engine_multiview_1.png" width="150" alt="Flank Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Dorsal Profile (180°)</b></sub><br/><br/><a href="assets/art/talos-pain-engine_multiview_2.png"><img src="assets/art/talos-pain-engine_multiview_2.png" width="150" alt="Dorsal Profile" /></a></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="3" align="center">⚔️ Primary Armament Multi-View: Macro-Scalpel</th>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><sub><b>Lateral Aspect</b></sub><br/><br/><a href="assets/art/talos-macro-scalpel_multiview_0.png"><img src="assets/art/talos-macro-scalpel_multiview_0.png" width="90" alt="Weapon View 1" /></a></td>
+    <td width="33%" align="center"><sub><b>Dorsal Aspect</b></sub><br/><br/><a href="assets/art/talos-macro-scalpel_multiview_1.png"><img src="assets/art/talos-macro-scalpel_multiview_1.png" width="90" alt="Weapon View 2" /></a></td>
+    <td width="33%" align="center"><sub><b>Cutting/Barrel Aspect</b></sub><br/><br/><a href="assets/art/talos-macro-scalpel_multiview_2.png"><img src="assets/art/talos-macro-scalpel_multiview_2.png" width="90" alt="Weapon View 3" /></a></td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="data/units/hekaton-land-fortress.json"><b>📄 Inspect Unit Dataslate (.json)</b></a> • <a href="data/weapons/heavy-magna-rail-cannon.json"><b>💥 Weapon Specs (.json)</b></a>
+  <a href="data/units/talos-pain-engine.json"><b>📄 Inspect Unit Dataslate (.json)</b></a> • <a href="data/weapons/talos-macro-scalpel.json"><b>💥 Weapon Specs (.json)</b></a>
 </p>
 
 </div>
