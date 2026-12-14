@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "talos-macro-scalpel",
-  "tacticalDescription": "Provisional monstrous creature profile centred on Macro-Scalpel; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional monstrous creature profile centred on Macro-Scalpel; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/talos-pain-engine_multiview_0.png",
+    "assets/art/talos-pain-engine_multiview_1.png",
+    "assets/art/talos-pain-engine_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/talos-pain-engine_concept.png",
+  "artImagePath": "assets/art/talos-pain-engine_concept.png"
 }
