@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `talos-pain-engine` | drukhari | monstrous_creature | talos-macro-scalpel |
 | `hekaton-land-fortress` | leagues_of_votann | lord_of_war | heavy-magna-rail-cannon |
 | `galatus-dreadnought` | adeptus_custodes | vehicle | galatus-warblade |
 | `penitent-engine` | adepta_sororitas | monstrous_creature | twin-penitent-buzz-blades |
@@ -131,6 +132,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `talos-macro-scalpel` | drukhari | melee_power |
 | `heavy-magna-rail-cannon` | leagues_of_votann | energy_gauss |
 | `galatus-warblade` | adeptus_custodes | melee_power |
 | `twin-penitent-buzz-blades` | adepta_sororitas | melee_chain |
@@ -250,6 +252,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `talos-pain-engine-transhuman_dread` | `talos-pain-engine` | transhuman_dread | Warhammer 40,000 Faction Index: Drukhari |
 | `hekaton-land-fortress-armor_durability` | `hekaton-land-fortress` | armor_durability | Warhammer 40,000 Faction Index: Leagues of Votann |
 | `galatus-dreadnought-armor_durability` | `galatus-dreadnought` | armor_durability | Warhammer 40,000 Faction Index: Adeptus Custodes |
 | `penitent-engine-transhuman_dread` | `penitent-engine` | transhuman_dread | Warhammer 40,000 Faction Index: Adepta Sororitas |
@@ -400,7 +403,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 | line_infantry | 29 | cadian-shock-trooper |
 | heavy_support | 22 | — |
 | fast_attack | 24 | — |
-| monstrous_creature | 5 | — |
+| monstrous_creature | 6 | — |
 | vehicle | 4 | — |
 | lord_of_war | 1 | — |
 
@@ -410,6 +413,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-14 | `talos-pain-engine`, `talos-macro-scalpel`, `talos-pain-engine-transhuman_dread` | statvault-wiki-agent |
 | 2026-12-13 | `hekaton-land-fortress`, `heavy-magna-rail-cannon`, `hekaton-land-fortress-armor_durability` | statvault-wiki-agent |
 | 2026-12-12 | `galatus-dreadnought`, `galatus-warblade`, `galatus-dreadnought-armor_durability` | statvault-wiki-agent |
 | 2026-12-11 | `penitent-engine`, `twin-penitent-buzz-blades`, `penitent-engine-transhuman_dread` | statvault-wiki-agent |
