@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `eradicator-squad` | adeptus_astartes | heavy_support | melta-rifle |
 | `canoptek-wraiths` | necrons | fast_attack | wraith-vicious-claws |
 | `talos-pain-engine` | drukhari | monstrous_creature | talos-macro-scalpel |
 | `hekaton-land-fortress` | leagues_of_votann | lord_of_war | heavy-magna-rail-cannon |
@@ -133,6 +134,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `melta-rifle` | adeptus_astartes | energy_melta |
 | `wraith-vicious-claws` | necrons | melee_power |
 | `talos-macro-scalpel` | drukhari | melee_power |
 | `heavy-magna-rail-cannon` | leagues_of_votann | energy_gauss |
@@ -254,6 +256,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `eradicator-squad-armor_durability` | `eradicator-squad` | armor_durability | Warhammer 40,000 Faction Index: Adeptus Astartes |
 | `canoptek-wraiths-velocity_discrepancy` | `canoptek-wraiths` | velocity_discrepancy | Warhammer 40,000 Faction Index: Necrons |
 | `talos-pain-engine-transhuman_dread` | `talos-pain-engine` | transhuman_dread | Warhammer 40,000 Faction Index: Drukhari |
 | `hekaton-land-fortress-armor_durability` | `hekaton-land-fortress` | armor_durability | Warhammer 40,000 Faction Index: Leagues of Votann |
@@ -404,7 +407,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 |------|-------|---------|
 | shock_infantry | 29 | intercessor, kasrkin, ork-boyz, chaos-chosen |
 | line_infantry | 29 | cadian-shock-trooper |
-| heavy_support | 22 | — |
+| heavy_support | 23 | — |
 | fast_attack | 25 | — |
 | monstrous_creature | 6 | — |
 | vehicle | 4 | — |
@@ -416,6 +419,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-16 | `eradicator-squad`, `melta-rifle`, `eradicator-squad-armor_durability` | statvault-wiki-agent |
 | 2026-12-15 | `canoptek-wraiths`, `wraith-vicious-claws`, `canoptek-wraiths-velocity_discrepancy` | statvault-wiki-agent |
 | 2026-12-14 | `talos-pain-engine`, `talos-macro-scalpel`, `talos-pain-engine-transhuman_dread` | statvault-wiki-agent |
 | 2026-12-13 | `hekaton-land-fortress`, `heavy-magna-rail-cannon`, `hekaton-land-fortress-armor_durability` | statvault-wiki-agent |

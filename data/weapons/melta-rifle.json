@@ -1,0 +1,27 @@
+{
+  "id": "2964786b-f45e-4c95-9cd0-09a5ca784314",
+  "slug": "melta-rifle",
+  "name": "Melta Rifle",
+  "type": "energy_melta",
+  "faction": "adeptus_astartes",
+  "engineDamage": {
+    "baseDamage": 82,
+    "armorPenetration": 78,
+    "attacksPerSecond": 0.45,
+    "rangeMeters": 90,
+    "accuracyPercent": 76,
+    "projectileVelocityMps": 1000,
+    "burstCount": 1,
+    "reloadTimeSeconds": 3.2
+  },
+  "loreDescriptor": {
+    "caliber": "Short-range thermal beam",
+    "propellant": "Fusion-reactor fuel charge",
+    "muzzleVelocityMps": 299792458,
+    "effectiveRangeKm": 0.25,
+    "loreEffectDescription": "Melta Rifle is the selected primary armament for Eradicator Squad. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Adeptus Astartes. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "melta-rifle-icon",
+  "artImagePath": "/assets/art/melta_rifle.jpg"
+}
