@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "meltdown-hunting-lance",
-  "tacticalDescription": "Provisional fast attack profile centred on Meltdown Hunting Lance; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional fast attack profile centred on Meltdown Hunting Lance; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/attilan-rough-riders_multiview_0.png",
+    "assets/art/attilan-rough-riders_multiview_1.png",
+    "assets/art/attilan-rough-riders_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/attilan-rough-riders_concept.png",
+  "artImagePath": "assets/art/attilan-rough-riders_concept.png"
 }
