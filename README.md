@@ -34,15 +34,15 @@
 <!-- FEATURED_HEADER_START -->
 <div align="center">
 
-## 🌟 Daily Featured Dataslate: Eradicator Squad
+## 🌟 Daily Featured Dataslate: Attilan Rough Riders
 *Autonomous Ingestion Pipeline — Canonical Lore Research, Multi-View Asset Suite & Battlefield Concept Art*
 
 <table>
   <tr>
     <td align="center">
-      <img src="assets/art/eradicator-squad_concept.png" alt="Eradicator Squad in Action" width="100%" style="border-radius: 8px;" />
+      <img src="assets/art/attilan-rough-riders_concept.png" alt="Attilan Rough Riders in Action" width="100%" style="border-radius: 8px;" />
       <br/>
-      <sub><b>⚔️ Tactical Reconnaissance Visual:</b> <i>Eradicator Squad deployed in active battlefield engagement</i></sub>
+      <sub><b>⚔️ Tactical Reconnaissance Visual:</b> <i>Attilan Rough Riders deployed in active battlefield engagement</i></sub>
     </td>
   </tr>
 </table>
@@ -50,25 +50,25 @@
 <table>
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/art/eradicator-squad_multiview_0.png" alt="Eradicator Squad" width="100%" style="border-radius: 8px; max-height: 320px; object-fit: contain;" />
+      <img src="assets/art/attilan-rough-riders_multiview_0.png" alt="Attilan Rough Riders" width="100%" style="border-radius: 8px; max-height: 320px; object-fit: contain;" />
       <br/>
       <sub><b>StatVault Asset:</b> Primary Tactical Profile</sub>
     </td>
     <td width="62%" valign="top">
-      <h3><b>Eradicator Squad</b></h3>
+      <h3><b>Attilan Rough Riders</b></h3>
       <p>
-        <img src="https://img.shields.io/badge/Faction-ADEPTUS%20ASTARTES-0055aa?style=flat-square" />
-        <img src="https://img.shields.io/badge/Role-HEAVY%20SUPPORT-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/Engine_Cost-900%20pts-gold?style=flat-square" />
+        <img src="https://img.shields.io/badge/Faction-ASTRA%20MILITARUM-446633?style=flat-square" />
+        <img src="https://img.shields.io/badge/Role-FAST%20ATTACK-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/Engine_Cost-820%20pts-gold?style=flat-square" />
       </p>
       <p><b>📖 Tactical Analysis:</b><br/>
-      <i>"Provisional heavy support profile centred on Melta Rifle; retain as unapproved until detailed balance and source review."</i></p>
+      <i>"Provisional fast attack profile centred on Meltdown Hunting Lance; retain as unapproved until detailed balance and source review."</i></p>
       <p><b>⚡ Dual-Lens Engine vs Lore Balance:</b><br/>
-      • <b>Lore Armor Protection:</b> 280mm RHAe<br/>
-      • <b>In-Engine Durability:</b> 1500 HP (Armor Rating: 120)<br/>
-      • <b>RTS Tactical Speed:</b> 9.4 mph (15.1 km/h)<br/>
-      • <b>Primary Armament:</b> Melta Rifle (AP: 78, Base Dmg: 82)<br/>
-      • <b>Lore Phenomenon:</b> Eradicator Squad is a Adeptus Astartes heavy support formation queued for corpus expansion. Temporary static backlog seed; quantitative valu...</p>
+      • <b>Lore Armor Protection:</b> 43mm RHAe<br/>
+      • <b>In-Engine Durability:</b> 1100 HP (Armor Rating: 40)<br/>
+      • <b>RTS Tactical Speed:</b> 13.9 mph (22.3 km/h)<br/>
+      • <b>Primary Armament:</b> Meltdown Hunting Lance (AP: 78, Base Dmg: 82)<br/>
+      • <b>Lore Phenomenon:</b> Attilan Rough Riders is a Astra Militarum fast attack formation queued for corpus expansion. Temporary static backlog seed; quantitative val...</p>
     </td>
   </tr>
 </table>
@@ -78,25 +78,25 @@
     <th colspan="3" align="center">🧬 Unit Orthographic Multi-View (3 Angles)</th>
   </tr>
   <tr>
-    <td width="33%" align="center"><sub><b>Front Profile (0°)</b></sub><br/><br/><a href="assets/art/eradicator-squad_multiview_0.png"><img src="assets/art/eradicator-squad_multiview_0.png" width="150" alt="Front Profile" /></a></td>
-    <td width="33%" align="center"><sub><b>Flank Profile (90°)</b></sub><br/><br/><a href="assets/art/eradicator-squad_multiview_1.png"><img src="assets/art/eradicator-squad_multiview_1.png" width="150" alt="Flank Profile" /></a></td>
-    <td width="33%" align="center"><sub><b>Dorsal Profile (180°)</b></sub><br/><br/><a href="assets/art/eradicator-squad_multiview_2.png"><img src="assets/art/eradicator-squad_multiview_2.png" width="150" alt="Dorsal Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Front Profile (0°)</b></sub><br/><br/><a href="assets/art/attilan-rough-riders_multiview_0.png"><img src="assets/art/attilan-rough-riders_multiview_0.png" width="150" alt="Front Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Flank Profile (90°)</b></sub><br/><br/><a href="assets/art/attilan-rough-riders_multiview_1.png"><img src="assets/art/attilan-rough-riders_multiview_1.png" width="150" alt="Flank Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Dorsal Profile (180°)</b></sub><br/><br/><a href="assets/art/attilan-rough-riders_multiview_2.png"><img src="assets/art/attilan-rough-riders_multiview_2.png" width="150" alt="Dorsal Profile" /></a></td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <th colspan="3" align="center">⚔️ Primary Armament Multi-View: Melta Rifle</th>
+    <th colspan="3" align="center">⚔️ Primary Armament Multi-View: Meltdown Hunting Lance</th>
   </tr>
   <tr>
-    <td width="33%" align="center"><sub><b>Lateral Aspect</b></sub><br/><br/><a href="assets/art/melta-rifle_multiview_0.png"><img src="assets/art/melta-rifle_multiview_0.png" width="90" alt="Weapon View 1" /></a></td>
-    <td width="33%" align="center"><sub><b>Dorsal Aspect</b></sub><br/><br/><a href="assets/art/melta-rifle_multiview_1.png"><img src="assets/art/melta-rifle_multiview_1.png" width="90" alt="Weapon View 2" /></a></td>
-    <td width="33%" align="center"><sub><b>Cutting/Barrel Aspect</b></sub><br/><br/><a href="assets/art/melta-rifle_multiview_2.png"><img src="assets/art/melta-rifle_multiview_2.png" width="90" alt="Weapon View 3" /></a></td>
+    <td width="33%" align="center"><sub><b>Lateral Aspect</b></sub><br/><br/><a href="assets/art/meltdown-hunting-lance_multiview_0.png"><img src="assets/art/meltdown-hunting-lance_multiview_0.png" width="90" alt="Weapon View 1" /></a></td>
+    <td width="33%" align="center"><sub><b>Dorsal Aspect</b></sub><br/><br/><a href="assets/art/meltdown-hunting-lance_multiview_1.png"><img src="assets/art/meltdown-hunting-lance_multiview_1.png" width="90" alt="Weapon View 2" /></a></td>
+    <td width="33%" align="center"><sub><b>Cutting/Barrel Aspect</b></sub><br/><br/><a href="assets/art/meltdown-hunting-lance_multiview_2.png"><img src="assets/art/meltdown-hunting-lance_multiview_2.png" width="90" alt="Weapon View 3" /></a></td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="data/units/eradicator-squad.json"><b>📄 Inspect Unit Dataslate (.json)</b></a> • <a href="data/weapons/melta-rifle.json"><b>💥 Weapon Specs (.json)</b></a>
+  <a href="data/units/attilan-rough-riders.json"><b>📄 Inspect Unit Dataslate (.json)</b></a> • <a href="data/weapons/meltdown-hunting-lance.json"><b>💥 Weapon Specs (.json)</b></a>
 </p>
 
 </div>
