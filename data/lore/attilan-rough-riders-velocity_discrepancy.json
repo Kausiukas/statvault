@@ -1,0 +1,18 @@
+{
+  "id": "976a0d78-18e5-48a0-9343-2d99f8ca5f8d",
+  "unitSlug": "attilan-rough-riders",
+  "category": "velocity_discrepancy",
+  "citation": {
+    "title": "Warhammer 40,000 Faction Index: Astra Militarum",
+    "author": "Games Workshop",
+    "publisher": "Games Workshop",
+    "publicationYear": 2023,
+    "pageOrChapter": "Faction datasheet; exact page pending moderator verification"
+  },
+  "excerpt": "Editorial research note for Attilan Rough Riders: this provisional annotation maps its battlefield identity and primary armament to a Warcore estimate. Verify the quantitative claims against the current official datasheet and a supporting narrative source before approval.",
+  "discrepancyFactor": 1.5,
+  "approvedByModerator": false,
+  "submittedAt": "2026-12-17T05:01:33.059Z",
+  "submittedBy": "statvault-wiki-agent",
+  "upvotes": 0
+}
