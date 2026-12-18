@@ -1,0 +1,27 @@
+{
+  "id": "009d81ad-bdd9-4b5e-9c94-411fd396b0c7",
+  "slug": "daemonic-talons",
+  "name": "Daemonic Talons",
+  "type": "warp_daemon",
+  "faction": "chaos_space_marines",
+  "engineDamage": {
+    "baseDamage": 64,
+    "armorPenetration": 60,
+    "attacksPerSecond": 1.35,
+    "rangeMeters": 24,
+    "accuracyPercent": 76,
+    "projectileVelocityMps": 260,
+    "burstCount": 1,
+    "reloadTimeSeconds": 1.8
+  },
+  "loreDescriptor": {
+    "caliber": "Warp-charged manifestation",
+    "propellant": "Immaterium resonance",
+    "muzzleVelocityMps": 0,
+    "effectiveRangeKm": 0.12,
+    "loreEffectDescription": "Daemonic Talons is the selected primary armament for Possessed Marines. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Chaos Space Marines. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "daemonic-talons-icon",
+  "artImagePath": "/assets/art/daemonic_talons.jpg"
+}
