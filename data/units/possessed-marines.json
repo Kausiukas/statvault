@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "daemonic-talons",
-  "tacticalDescription": "Provisional monstrous creature profile centred on Daemonic Talons; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional monstrous creature profile centred on Daemonic Talons; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/possessed-marines_multiview_0.png",
+    "assets/art/possessed-marines_multiview_1.png",
+    "assets/art/possessed-marines_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/possessed-marines_concept.png",
+  "artImagePath": "assets/art/possessed-marines_concept.png"
 }
