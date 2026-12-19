@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "breacha-ram",
-  "tacticalDescription": "Provisional line infantry profile centred on Breacha Ram; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional line infantry profile centred on Breacha Ram; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/ork-kommandos_multiview_0.png",
+    "assets/art/ork-kommandos_multiview_1.png",
+    "assets/art/ork-kommandos_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/ork-kommandos_concept.png",
+  "artImagePath": "assets/art/ork-kommandos_concept.png"
 }

@@ -23,5 +23,10 @@
     "citation": "Warhammer 40,000 Faction Index: Orks. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
   },
   "iconSlug": "breacha-ram-icon",
-  "artImagePath": "/assets/art/breacha_ram.jpg"
+  "artImagePath": "assets/art/breacha-ram_multiview_0.png",
+  "multiviewImages": [
+    "assets/art/breacha-ram_multiview_0.png",
+    "assets/art/breacha-ram_multiview_1.png",
+    "assets/art/breacha-ram_multiview_2.png"
+  ]
 }
