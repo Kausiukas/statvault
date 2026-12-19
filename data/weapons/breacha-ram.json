@@ -1,0 +1,27 @@
+{
+  "id": "08b0580b-3b4a-4cca-adf4-4fa7d24d00b1",
+  "slug": "breacha-ram",
+  "name": "Breacha Ram",
+  "type": "melee_crude",
+  "faction": "orks",
+  "engineDamage": {
+    "baseDamage": 39,
+    "armorPenetration": 24,
+    "attacksPerSecond": 1.6,
+    "rangeMeters": 2,
+    "accuracyPercent": 72,
+    "projectileVelocityMps": 0,
+    "burstCount": 1,
+    "reloadTimeSeconds": 0
+  },
+  "loreDescriptor": {
+    "caliber": "Heavy hand-forged melee implement",
+    "propellant": "User strength",
+    "muzzleVelocityMps": 0,
+    "effectiveRangeKm": 0.002,
+    "loreEffectDescription": "Breacha Ram is the selected primary armament for Ork Kommandos. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Orks. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "breacha-ram-icon",
+  "artImagePath": "/assets/art/breacha_ram.jpg"
+}

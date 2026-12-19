@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `ork-kommandos` | orks | line_infantry | breacha-ram |
 | `possessed-marines` | chaos_space_marines | monstrous_creature | daemonic-talons |
 | `attilan-rough-riders` | astra_militarum | fast_attack | meltdown-hunting-lance |
 | `eradicator-squad` | adeptus_astartes | heavy_support | melta-rifle |
@@ -136,6 +137,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `breacha-ram` | orks | melee_crude |
 | `daemonic-talons` | chaos_space_marines | warp_daemon |
 | `meltdown-hunting-lance` | astra_militarum | energy_melta |
 | `melta-rifle` | adeptus_astartes | energy_melta |
@@ -260,6 +262,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `ork-kommandos-weapon_potency` | `ork-kommandos` | weapon_potency | Warhammer 40,000 Faction Index: Orks |
 | `possessed-marines-warp_corruption` | `possessed-marines` | warp_corruption | Warhammer 40,000 Faction Index: Chaos Space Marines |
 | `attilan-rough-riders-velocity_discrepancy` | `attilan-rough-riders` | velocity_discrepancy | Warhammer 40,000 Faction Index: Astra Militarum |
 | `eradicator-squad-armor_durability` | `eradicator-squad` | armor_durability | Warhammer 40,000 Faction Index: Adeptus Astartes |
@@ -412,7 +415,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 | Role | Count | Example |
 |------|-------|---------|
 | shock_infantry | 29 | intercessor, kasrkin, ork-boyz, chaos-chosen |
-| line_infantry | 29 | cadian-shock-trooper |
+| line_infantry | 30 | cadian-shock-trooper |
 | heavy_support | 23 | — |
 | fast_attack | 26 | — |
 | monstrous_creature | 7 | — |
@@ -425,6 +428,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-19 | `ork-kommandos`, `breacha-ram`, `ork-kommandos-weapon_potency` | statvault-wiki-agent |
 | 2026-12-18 | `possessed-marines`, `daemonic-talons`, `possessed-marines-warp_corruption` | statvault-wiki-agent |
 | 2026-12-17 | `attilan-rough-riders`, `meltdown-hunting-lance`, `attilan-rough-riders-velocity_discrepancy` | statvault-wiki-agent |
 | 2026-12-16 | `eradicator-squad`, `melta-rifle`, `eradicator-squad-armor_durability` | statvault-wiki-agent |
