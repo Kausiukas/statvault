@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `windriders` | aeldari | fast_attack | windrider-shuriken-cannon |
 | `ork-kommandos` | orks | line_infantry | breacha-ram |
 | `possessed-marines` | chaos_space_marines | monstrous_creature | daemonic-talons |
 | `attilan-rough-riders` | astra_militarum | fast_attack | meltdown-hunting-lance |
@@ -137,6 +138,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `windrider-shuriken-cannon` | aeldari | energy_shuriken |
 | `breacha-ram` | orks | melee_crude |
 | `daemonic-talons` | chaos_space_marines | warp_daemon |
 | `meltdown-hunting-lance` | astra_militarum | energy_melta |
@@ -262,6 +264,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `windriders-velocity_discrepancy` | `windriders` | velocity_discrepancy | Warhammer 40,000 Faction Index: Aeldari |
 | `ork-kommandos-weapon_potency` | `ork-kommandos` | weapon_potency | Warhammer 40,000 Faction Index: Orks |
 | `possessed-marines-warp_corruption` | `possessed-marines` | warp_corruption | Warhammer 40,000 Faction Index: Chaos Space Marines |
 | `attilan-rough-riders-velocity_discrepancy` | `attilan-rough-riders` | velocity_discrepancy | Warhammer 40,000 Faction Index: Astra Militarum |
@@ -417,7 +420,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 | shock_infantry | 29 | intercessor, kasrkin, ork-boyz, chaos-chosen |
 | line_infantry | 30 | cadian-shock-trooper |
 | heavy_support | 23 | — |
-| fast_attack | 26 | — |
+| fast_attack | 27 | — |
 | monstrous_creature | 7 | — |
 | vehicle | 4 | — |
 | lord_of_war | 1 | — |
@@ -428,6 +431,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-20 | `windriders`, `windrider-shuriken-cannon`, `windriders-velocity_discrepancy` | statvault-wiki-agent |
 | 2026-12-19 | `ork-kommandos`, `breacha-ram`, `ork-kommandos-weapon_potency` | statvault-wiki-agent |
 | 2026-12-18 | `possessed-marines`, `daemonic-talons`, `possessed-marines-warp_corruption` | statvault-wiki-agent |
 | 2026-12-17 | `attilan-rough-riders`, `meltdown-hunting-lance`, `attilan-rough-riders-velocity_discrepancy` | statvault-wiki-agent |
