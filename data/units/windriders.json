@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "windrider-shuriken-cannon",
-  "tacticalDescription": "Provisional fast attack profile centred on Windrider Shuriken Cannon; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional fast attack profile centred on Windrider Shuriken Cannon; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/windriders_multiview_0.png",
+    "assets/art/windriders_multiview_1.png",
+    "assets/art/windriders_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/windriders_concept.png",
+  "artImagePath": "assets/art/windriders_concept.png"
 }
