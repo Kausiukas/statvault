@@ -1,0 +1,27 @@
+{
+  "id": "c8bac8d8-1692-4365-9c85-a2cb388e45fd",
+  "slug": "zoanthrope-warp-blast",
+  "name": "Warp Blast",
+  "type": "warp_daemon",
+  "faction": "tyranids",
+  "engineDamage": {
+    "baseDamage": 64,
+    "armorPenetration": 60,
+    "attacksPerSecond": 1.35,
+    "rangeMeters": 24,
+    "accuracyPercent": 76,
+    "projectileVelocityMps": 260,
+    "burstCount": 1,
+    "reloadTimeSeconds": 1.8
+  },
+  "loreDescriptor": {
+    "caliber": "Warp-charged manifestation",
+    "propellant": "Immaterium resonance",
+    "muzzleVelocityMps": 0,
+    "effectiveRangeKm": 0.12,
+    "loreEffectDescription": "Warp Blast is the selected primary armament for Zoanthrope Brood. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Tyranids. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "zoanthrope-warp-blast-icon",
+  "artImagePath": "/assets/art/zoanthrope_warp_blast.jpg"
+}
