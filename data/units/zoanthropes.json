@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "zoanthrope-warp-blast",
-  "tacticalDescription": "Provisional heavy support profile centred on Warp Blast; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional heavy support profile centred on Warp Blast; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/zoanthropes_multiview_0.png",
+    "assets/art/zoanthropes_multiview_1.png",
+    "assets/art/zoanthropes_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/zoanthropes_concept.png",
+  "artImagePath": "assets/art/zoanthropes_concept.png"
 }
