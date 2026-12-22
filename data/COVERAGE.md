@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `devilfish-transport` | tau_empire | vehicle | devilfish-accelerator-burst-cannon |
 | `zoanthropes` | tyranids | heavy_support | zoanthrope-warp-blast |
 | `windriders` | aeldari | fast_attack | windrider-shuriken-cannon |
 | `ork-kommandos` | orks | line_infantry | breacha-ram |
@@ -139,6 +140,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `devilfish-accelerator-burst-cannon` | tau_empire | energy_pulse |
 | `zoanthrope-warp-blast` | tyranids | warp_daemon |
 | `windrider-shuriken-cannon` | aeldari | energy_shuriken |
 | `breacha-ram` | orks | melee_crude |
@@ -266,6 +268,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `devilfish-transport-armor_durability` | `devilfish-transport` | armor_durability | Warhammer 40,000 Faction Index: T'au Empire |
 | `zoanthropes-warp_corruption` | `zoanthropes` | warp_corruption | Warhammer 40,000 Faction Index: Tyranids |
 | `windriders-velocity_discrepancy` | `windriders` | velocity_discrepancy | Warhammer 40,000 Faction Index: Aeldari |
 | `ork-kommandos-weapon_potency` | `ork-kommandos` | weapon_potency | Warhammer 40,000 Faction Index: Orks |
@@ -425,7 +428,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 | heavy_support | 24 | — |
 | fast_attack | 27 | — |
 | monstrous_creature | 7 | — |
-| vehicle | 4 | — |
+| vehicle | 5 | — |
 | lord_of_war | 1 | — |
 
 ---
@@ -434,6 +437,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-22 | `devilfish-transport`, `devilfish-accelerator-burst-cannon`, `devilfish-transport-armor_durability` | statvault-wiki-agent |
 | 2026-12-21 | `zoanthropes`, `zoanthrope-warp-blast`, `zoanthropes-warp_corruption` | statvault-wiki-agent |
 | 2026-12-20 | `windriders`, `windrider-shuriken-cannon`, `windriders-velocity_discrepancy` | statvault-wiki-agent |
 | 2026-12-19 | `ork-kommandos`, `breacha-ram`, `ork-kommandos-weapon_potency` | statvault-wiki-agent |
