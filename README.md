@@ -34,15 +34,15 @@
 <!-- FEATURED_HEADER_START -->
 <div align="center">
 
-## 🌟 Daily Featured Dataslate: Devilfish Transport
+## 🌟 Daily Featured Dataslate: Paragon Warsuit Squad
 *Autonomous Ingestion Pipeline — Canonical Lore Research, Multi-View Asset Suite & Battlefield Concept Art*
 
 <table>
   <tr>
     <td align="center">
-      <img src="assets/art/devilfish-transport_concept.png" alt="Devilfish Transport in Action" width="100%" style="border-radius: 8px;" />
+      <img src="assets/art/paragon-warsuits_concept.png" alt="Paragon Warsuit Squad in Action" width="100%" style="border-radius: 8px;" />
       <br/>
-      <sub><b>⚔️ Tactical Reconnaissance Visual:</b> <i>Devilfish Transport deployed in active battlefield engagement</i></sub>
+      <sub><b>⚔️ Tactical Reconnaissance Visual:</b> <i>Paragon Warsuit Squad deployed in active battlefield engagement</i></sub>
     </td>
   </tr>
 </table>
@@ -50,25 +50,25 @@
 <table>
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/art/devilfish-transport_multiview_0.png" alt="Devilfish Transport" width="100%" style="border-radius: 8px; max-height: 320px; object-fit: contain;" />
+      <img src="assets/art/paragon-warsuits_multiview_0.png" alt="Paragon Warsuit Squad" width="100%" style="border-radius: 8px; max-height: 320px; object-fit: contain;" />
       <br/>
       <sub><b>StatVault Asset:</b> Primary Tactical Profile</sub>
     </td>
     <td width="62%" valign="top">
-      <h3><b>Devilfish Transport</b></h3>
+      <h3><b>Paragon Warsuit Squad</b></h3>
       <p>
-        <img src="https://img.shields.io/badge/Faction-TAU%20EMPIRE-555555?style=flat-square" />
-        <img src="https://img.shields.io/badge/Role-VEHICLE-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/Engine_Cost-1450%20pts-gold?style=flat-square" />
+        <img src="https://img.shields.io/badge/Faction-ADEPTA%20SORORITAS-555555?style=flat-square" />
+        <img src="https://img.shields.io/badge/Role-HEAVY%20SUPPORT-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/Engine_Cost-900%20pts-gold?style=flat-square" />
       </p>
       <p><b>📖 Tactical Analysis:</b><br/>
-      <i>"Provisional vehicle profile centred on Accelerator Burst Cannon; retain as unapproved until detailed balance and source review."</i></p>
+      <i>"Provisional heavy support profile centred on Paragon Multi-Melta; retain as unapproved until detailed balance and source review."</i></p>
       <p><b>⚡ Dual-Lens Engine vs Lore Balance:</b><br/>
-      • <b>Lore Armor Protection:</b> 188mm RHAe<br/>
-      • <b>In-Engine Durability:</b> 4200 HP (Armor Rating: 110)<br/>
-      • <b>RTS Tactical Speed:</b> 11.9 mph (19.1 km/h)<br/>
-      • <b>Primary Armament:</b> Accelerator Burst Cannon (AP: 31, Base Dmg: 40)<br/>
-      • <b>Lore Phenomenon:</b> Devilfish Transport is a T'au Empire vehicle formation queued for corpus expansion. Temporary static backlog seed; quantitative values requi...</p>
+      • <b>Lore Armor Protection:</b> 210mm RHAe<br/>
+      • <b>In-Engine Durability:</b> 1500 HP (Armor Rating: 100)<br/>
+      • <b>RTS Tactical Speed:</b> 7.6 mph (12.2 km/h)<br/>
+      • <b>Primary Armament:</b> Paragon Multi-Melta (AP: 78, Base Dmg: 82)<br/>
+      • <b>Lore Phenomenon:</b> Paragon Warsuit Squad is a Adepta Sororitas heavy support formation queued for corpus expansion. Temporary static backlog seed; quantitative...</p>
     </td>
   </tr>
 </table>
@@ -78,25 +78,25 @@
     <th colspan="3" align="center">🧬 Unit Orthographic Multi-View (3 Angles)</th>
   </tr>
   <tr>
-    <td width="33%" align="center"><sub><b>Front Profile (0°)</b></sub><br/><br/><a href="assets/art/devilfish-transport_multiview_0.png"><img src="assets/art/devilfish-transport_multiview_0.png" width="150" alt="Front Profile" /></a></td>
-    <td width="33%" align="center"><sub><b>Flank Profile (90°)</b></sub><br/><br/><a href="assets/art/devilfish-transport_multiview_1.png"><img src="assets/art/devilfish-transport_multiview_1.png" width="150" alt="Flank Profile" /></a></td>
-    <td width="33%" align="center"><sub><b>Dorsal Profile (180°)</b></sub><br/><br/><a href="assets/art/devilfish-transport_multiview_2.png"><img src="assets/art/devilfish-transport_multiview_2.png" width="150" alt="Dorsal Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Front Profile (0°)</b></sub><br/><br/><a href="assets/art/paragon-warsuits_multiview_0.png"><img src="assets/art/paragon-warsuits_multiview_0.png" width="150" alt="Front Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Flank Profile (90°)</b></sub><br/><br/><a href="assets/art/paragon-warsuits_multiview_1.png"><img src="assets/art/paragon-warsuits_multiview_1.png" width="150" alt="Flank Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Dorsal Profile (180°)</b></sub><br/><br/><a href="assets/art/paragon-warsuits_multiview_2.png"><img src="assets/art/paragon-warsuits_multiview_2.png" width="150" alt="Dorsal Profile" /></a></td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <th colspan="3" align="center">⚔️ Primary Armament Multi-View: Accelerator Burst Cannon</th>
+    <th colspan="3" align="center">⚔️ Primary Armament Multi-View: Paragon Multi-Melta</th>
   </tr>
   <tr>
-    <td width="33%" align="center"><sub><b>Lateral Aspect</b></sub><br/><br/><a href="assets/art/devilfish-accelerator-burst-cannon_multiview_0.png"><img src="assets/art/devilfish-accelerator-burst-cannon_multiview_0.png" width="90" alt="Weapon View 1" /></a></td>
-    <td width="33%" align="center"><sub><b>Dorsal Aspect</b></sub><br/><br/><a href="assets/art/devilfish-accelerator-burst-cannon_multiview_1.png"><img src="assets/art/devilfish-accelerator-burst-cannon_multiview_1.png" width="90" alt="Weapon View 2" /></a></td>
-    <td width="33%" align="center"><sub><b>Cutting/Barrel Aspect</b></sub><br/><br/><a href="assets/art/devilfish-accelerator-burst-cannon_multiview_2.png"><img src="assets/art/devilfish-accelerator-burst-cannon_multiview_2.png" width="90" alt="Weapon View 3" /></a></td>
+    <td width="33%" align="center"><sub><b>Lateral Aspect</b></sub><br/><br/><a href="assets/art/paragon-multi-melta_multiview_0.png"><img src="assets/art/paragon-multi-melta_multiview_0.png" width="90" alt="Weapon View 1" /></a></td>
+    <td width="33%" align="center"><sub><b>Dorsal Aspect</b></sub><br/><br/><a href="assets/art/paragon-multi-melta_multiview_1.png"><img src="assets/art/paragon-multi-melta_multiview_1.png" width="90" alt="Weapon View 2" /></a></td>
+    <td width="33%" align="center"><sub><b>Cutting/Barrel Aspect</b></sub><br/><br/><a href="assets/art/paragon-multi-melta_multiview_2.png"><img src="assets/art/paragon-multi-melta_multiview_2.png" width="90" alt="Weapon View 3" /></a></td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="data/units/devilfish-transport.json"><b>📄 Inspect Unit Dataslate (.json)</b></a> • <a href="data/weapons/devilfish-accelerator-burst-cannon.json"><b>💥 Weapon Specs (.json)</b></a>
+  <a href="data/units/paragon-warsuits.json"><b>📄 Inspect Unit Dataslate (.json)</b></a> • <a href="data/weapons/paragon-multi-melta.json"><b>💥 Weapon Specs (.json)</b></a>
 </p>
 
 </div>
