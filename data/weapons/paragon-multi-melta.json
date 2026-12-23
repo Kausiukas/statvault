@@ -1,0 +1,27 @@
+{
+  "id": "b4e249ca-b126-4a4b-9947-9e929b319fc3",
+  "slug": "paragon-multi-melta",
+  "name": "Paragon Multi-Melta",
+  "type": "energy_melta",
+  "faction": "adepta_sororitas",
+  "engineDamage": {
+    "baseDamage": 82,
+    "armorPenetration": 78,
+    "attacksPerSecond": 0.45,
+    "rangeMeters": 90,
+    "accuracyPercent": 76,
+    "projectileVelocityMps": 1000,
+    "burstCount": 1,
+    "reloadTimeSeconds": 3.2
+  },
+  "loreDescriptor": {
+    "caliber": "Short-range thermal beam",
+    "propellant": "Fusion-reactor fuel charge",
+    "muzzleVelocityMps": 299792458,
+    "effectiveRangeKm": 0.25,
+    "loreEffectDescription": "Paragon Multi-Melta is the selected primary armament for Paragon Warsuit Squad. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Adepta Sororitas. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "paragon-multi-melta-icon",
+  "artImagePath": "/assets/art/paragon_multi_melta.jpg"
+}

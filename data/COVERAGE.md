@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `paragon-warsuits` | adepta_sororitas | heavy_support | paragon-multi-melta |
 | `devilfish-transport` | tau_empire | vehicle | devilfish-accelerator-burst-cannon |
 | `zoanthropes` | tyranids | heavy_support | zoanthrope-warp-blast |
 | `windriders` | aeldari | fast_attack | windrider-shuriken-cannon |
@@ -140,6 +141,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `paragon-multi-melta` | adepta_sororitas | energy_melta |
 | `devilfish-accelerator-burst-cannon` | tau_empire | energy_pulse |
 | `zoanthrope-warp-blast` | tyranids | warp_daemon |
 | `windrider-shuriken-cannon` | aeldari | energy_shuriken |
@@ -268,6 +270,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `paragon-warsuits-armor_durability` | `paragon-warsuits` | armor_durability | Warhammer 40,000 Faction Index: Adepta Sororitas |
 | `devilfish-transport-armor_durability` | `devilfish-transport` | armor_durability | Warhammer 40,000 Faction Index: T'au Empire |
 | `zoanthropes-warp_corruption` | `zoanthropes` | warp_corruption | Warhammer 40,000 Faction Index: Tyranids |
 | `windriders-velocity_discrepancy` | `windriders` | velocity_discrepancy | Warhammer 40,000 Faction Index: Aeldari |
@@ -425,7 +428,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 |------|-------|---------|
 | shock_infantry | 29 | intercessor, kasrkin, ork-boyz, chaos-chosen |
 | line_infantry | 30 | cadian-shock-trooper |
-| heavy_support | 24 | — |
+| heavy_support | 25 | — |
 | fast_attack | 27 | — |
 | monstrous_creature | 7 | — |
 | vehicle | 5 | — |
@@ -437,6 +440,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-23 | `paragon-warsuits`, `paragon-multi-melta`, `paragon-warsuits-armor_durability` | statvault-wiki-agent |
 | 2026-12-22 | `devilfish-transport`, `devilfish-accelerator-burst-cannon`, `devilfish-transport-armor_durability` | statvault-wiki-agent |
 | 2026-12-21 | `zoanthropes`, `zoanthrope-warp-blast`, `zoanthropes-warp_corruption` | statvault-wiki-agent |
 | 2026-12-20 | `windriders`, `windrider-shuriken-cannon`, `windriders-velocity_discrepancy` | statvault-wiki-agent |
