@@ -1,0 +1,64 @@
+{
+  "id": "3f6a33af-9c43-4b1b-82a9-2cbead304e60",
+  "slug": "venerable-land-raider",
+  "name": "Venerable Land Raider",
+  "faction": "adeptus_custodes",
+  "subFaction": "Adeptus Custodes",
+  "role": "vehicle",
+  "engineStats": {
+    "hitPoints": 4200,
+    "modelCount": 1,
+    "armor": 190,
+    "speedMps": 9.3,
+    "chargeSpeedMps": 11.6,
+    "acceleration": 4,
+    "massKgPerModel": 15600,
+    "leadership": 110,
+    "baseCostPoints": 1450,
+    "collisionRadiusM": 2.8
+  },
+  "loreStats": {
+    "reactionTimeMs": 1.5,
+    "sprintSpeedMps": 16.2,
+    "sprintSpeedMph": 36.2,
+    "dreadAuraRadiusM": 28,
+    "dreadShockFactor": 0.72,
+    "armorComposition": "Artificer-wrought auramite plate",
+    "armorEquivalentRHAmm": 503,
+    "combatStaminaHours": 168,
+    "citation": "Warhammer 40,000 Faction Index: Adeptus Custodes. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "loreSummary": "Venerable Land Raider is a Adeptus Custodes vehicle formation queued for corpus expansion. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "asset3d": {
+    "optimizedGlbPath": "/models/venerable-land-raider.opt.glb",
+    "dracoCompressionRatio": 0.91,
+    "vramFootprintMb": 7.2,
+    "polyCount": 20000,
+    "textureResolution": "2048x2048",
+    "ktx2Formats": [
+      "BC7",
+      "ASTC",
+      "ETC1S"
+    ]
+  },
+  "upiScores": {
+    "inEngine": {
+      "ehp": 100,
+      "mobility": 67,
+      "burstDmg": 13,
+      "sustainedDps": 17,
+      "utility": 98,
+      "mass": 100
+    },
+    "loreCanon": {
+      "ehp": 100,
+      "mobility": 100,
+      "burstDmg": 18,
+      "sustainedDps": 22,
+      "utility": 98,
+      "mass": 100
+    }
+  },
+  "primaryWeaponSlug": "venerable-twin-lascannon",
+  "tacticalDescription": "Provisional vehicle profile centred on Venerable Twin Lascannon; retain as unapproved until detailed balance and source review."
+}

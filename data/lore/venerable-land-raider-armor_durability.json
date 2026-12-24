@@ -1,0 +1,18 @@
+{
+  "id": "1f4a2c27-711d-4f83-8f3e-02c51824567d",
+  "unitSlug": "venerable-land-raider",
+  "category": "armor_durability",
+  "citation": {
+    "title": "Warhammer 40,000 Faction Index: Adeptus Custodes",
+    "author": "Games Workshop",
+    "publisher": "Games Workshop",
+    "publicationYear": 2023,
+    "pageOrChapter": "Faction datasheet; exact page pending moderator verification"
+  },
+  "excerpt": "Editorial research note for Venerable Land Raider: this provisional annotation maps its battlefield identity and primary armament to a Warcore estimate. Verify the quantitative claims against the current official datasheet and a supporting narrative source before approval.",
+  "discrepancyFactor": 1.5,
+  "approvedByModerator": false,
+  "submittedAt": "2026-12-24T05:01:51.516Z",
+  "submittedBy": "statvault-wiki-agent",
+  "upvotes": 0
+}

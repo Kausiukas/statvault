@@ -1,0 +1,27 @@
+{
+  "id": "8d60beb5-c844-47c7-b79a-8165286c8c89",
+  "slug": "venerable-twin-lascannon",
+  "name": "Venerable Twin Lascannon",
+  "type": "energy_las",
+  "faction": "adeptus_custodes",
+  "engineDamage": {
+    "baseDamage": 28,
+    "armorPenetration": 20,
+    "attacksPerSecond": 1.8,
+    "rangeMeters": 220,
+    "accuracyPercent": 78,
+    "projectileVelocityMps": 1200,
+    "burstCount": 2,
+    "reloadTimeSeconds": 1.4
+  },
+  "loreDescriptor": {
+    "caliber": "Coherent high-energy light pulse",
+    "propellant": "Rechargeable power cell",
+    "muzzleVelocityMps": 299792458,
+    "effectiveRangeKm": 1.2,
+    "loreEffectDescription": "Venerable Twin Lascannon is the selected primary armament for Venerable Land Raider. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Adeptus Custodes. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "venerable-twin-lascannon-icon",
+  "artImagePath": "/assets/art/venerable_twin_lascannon.jpg"
+}
