@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "venerable-twin-lascannon",
-  "tacticalDescription": "Provisional vehicle profile centred on Venerable Twin Lascannon; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional vehicle profile centred on Venerable Twin Lascannon; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/venerable-land-raider_multiview_0.png",
+    "assets/art/venerable-land-raider_multiview_1.png",
+    "assets/art/venerable-land-raider_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/venerable-land-raider_concept.png",
+  "artImagePath": "assets/art/venerable-land-raider_concept.png"
 }

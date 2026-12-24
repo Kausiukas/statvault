@@ -23,5 +23,10 @@
     "citation": "Warhammer 40,000 Faction Index: Adeptus Custodes. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
   },
   "iconSlug": "venerable-twin-lascannon-icon",
-  "artImagePath": "/assets/art/venerable_twin_lascannon.jpg"
+  "artImagePath": "assets/art/venerable-twin-lascannon_multiview_0.png",
+  "multiviewImages": [
+    "assets/art/venerable-twin-lascannon_multiview_0.png",
+    "assets/art/venerable-twin-lascannon_multiview_1.png",
+    "assets/art/venerable-twin-lascannon_multiview_2.png"
+  ]
 }
