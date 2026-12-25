@@ -23,5 +23,9 @@
     "citation": "Warhammer 40,000 Faction Index: Leagues of Votann. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
   },
   "iconSlug": "ancestral-ward-stave-icon",
-  "artImagePath": "/assets/art/ancestral_ward_stave.jpg"
+  "artImagePath": "assets/art/ancestral-ward-stave_multiview_0.png",
+  "multiviewImages": [
+    "assets/art/ancestral-ward-stave_multiview_0.png",
+    "assets/art/ancestral-ward-stave_multiview_1.png"
+  ]
 }

@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "ancestral-ward-stave",
-  "tacticalDescription": "Provisional line infantry profile centred on Ancestral Ward Stave; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional line infantry profile centred on Ancestral Ward Stave; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/grimnyr_multiview_0.png",
+    "assets/art/grimnyr_multiview_1.png",
+    "assets/art/grimnyr_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/grimnyr_concept.png",
+  "artImagePath": "assets/art/grimnyr_concept.png"
 }
