@@ -1,0 +1,27 @@
+{
+  "id": "12567afa-a157-46bf-baf2-9e697695a535",
+  "slug": "ancestral-ward-stave",
+  "name": "Ancestral Ward Stave",
+  "type": "melee_force",
+  "faction": "leagues_of_votann",
+  "engineDamage": {
+    "baseDamage": 62,
+    "armorPenetration": 58,
+    "attacksPerSecond": 1.4,
+    "rangeMeters": 2,
+    "accuracyPercent": 84,
+    "projectileVelocityMps": 0,
+    "burstCount": 1,
+    "reloadTimeSeconds": 0
+  },
+  "loreDescriptor": {
+    "caliber": "Psychically conductive melee focus",
+    "propellant": "Psyker-channelled force",
+    "muzzleVelocityMps": 0,
+    "effectiveRangeKm": 0.002,
+    "loreEffectDescription": "Ancestral Ward Stave is the selected primary armament for Grimnyr. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Leagues of Votann. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "ancestral-ward-stave-icon",
+  "artImagePath": "/assets/art/ancestral_ward_stave.jpg"
+}
