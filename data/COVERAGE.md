@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `cronos-pain-engine` | drukhari | monstrous_creature | spirit-syphon |
 | `grimnyr` | leagues_of_votann | line_infantry | ancestral-ward-stave |
 | `venerable-land-raider` | adeptus_custodes | vehicle | venerable-twin-lascannon |
 | `paragon-warsuits` | adepta_sororitas | heavy_support | paragon-multi-melta |
@@ -143,6 +144,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `spirit-syphon` | drukhari | warp_daemon |
 | `ancestral-ward-stave` | leagues_of_votann | melee_force |
 | `venerable-twin-lascannon` | adeptus_custodes | energy_las |
 | `paragon-multi-melta` | adepta_sororitas | energy_melta |
@@ -274,6 +276,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `cronos-pain-engine-warp_corruption` | `cronos-pain-engine` | warp_corruption | Warhammer 40,000 Faction Index: Drukhari |
 | `grimnyr-warp_corruption` | `grimnyr` | warp_corruption | Warhammer 40,000 Faction Index: Leagues of Votann |
 | `venerable-land-raider-armor_durability` | `venerable-land-raider` | armor_durability | Warhammer 40,000 Faction Index: Adeptus Custodes |
 | `paragon-warsuits-armor_durability` | `paragon-warsuits` | armor_durability | Warhammer 40,000 Faction Index: Adepta Sororitas |
@@ -436,7 +439,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 | line_infantry | 31 | cadian-shock-trooper |
 | heavy_support | 25 | — |
 | fast_attack | 27 | — |
-| monstrous_creature | 7 | — |
+| monstrous_creature | 8 | — |
 | vehicle | 6 | — |
 | lord_of_war | 1 | — |
 
@@ -446,6 +449,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-26 | `cronos-pain-engine`, `spirit-syphon`, `cronos-pain-engine-warp_corruption` | statvault-wiki-agent |
 | 2026-12-25 | `grimnyr`, `ancestral-ward-stave`, `grimnyr-warp_corruption` | statvault-wiki-agent |
 | 2026-12-24 | `venerable-land-raider`, `venerable-twin-lascannon`, `venerable-land-raider-armor_durability` | statvault-wiki-agent |
 | 2026-12-23 | `paragon-warsuits`, `paragon-multi-melta`, `paragon-warsuits-armor_durability` | statvault-wiki-agent |

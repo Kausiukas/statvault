@@ -1,0 +1,64 @@
+{
+  "id": "1bf91d61-9b87-4a4f-817f-4ab0a65851da",
+  "slug": "cronos-pain-engine",
+  "name": "Cronos Pain Engine",
+  "faction": "drukhari",
+  "subFaction": "Drukhari",
+  "role": "monstrous_creature",
+  "engineStats": {
+    "hitPoints": 3200,
+    "modelCount": 1,
+    "armor": 83,
+    "speedMps": 5.9,
+    "chargeSpeedMps": 7.4,
+    "acceleration": 4,
+    "massKgPerModel": 546,
+    "leadership": 78,
+    "baseCostPoints": 1250,
+    "collisionRadiusM": 1.8
+  },
+  "loreStats": {
+    "reactionTimeMs": 4,
+    "sprintSpeedMps": 10.4,
+    "sprintSpeedMph": 23.3,
+    "dreadAuraRadiusM": 10,
+    "dreadShockFactor": 0.32,
+    "armorComposition": "Lightweight barbed ghostplate and reflex mesh",
+    "armorEquivalentRHAmm": 128,
+    "combatStaminaHours": 18,
+    "citation": "Warhammer 40,000 Faction Index: Drukhari. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "loreSummary": "Cronos Pain Engine is a Drukhari monstrous creature formation queued for corpus expansion. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "asset3d": {
+    "optimizedGlbPath": "/models/cronos-pain-engine.opt.glb",
+    "dracoCompressionRatio": 0.91,
+    "vramFootprintMb": 7.2,
+    "polyCount": 20000,
+    "textureResolution": "2048x2048",
+    "ktx2Formats": [
+      "BC7",
+      "ASTC",
+      "ETC1S"
+    ]
+  },
+  "upiScores": {
+    "inEngine": {
+      "ehp": 99,
+      "mobility": 50,
+      "burstDmg": 22,
+      "sustainedDps": 29,
+      "utility": 48,
+      "mass": 91
+    },
+    "loreCanon": {
+      "ehp": 100,
+      "mobility": 92,
+      "burstDmg": 30,
+      "sustainedDps": 37,
+      "utility": 48,
+      "mass": 100
+    }
+  },
+  "primaryWeaponSlug": "spirit-syphon",
+  "tacticalDescription": "Provisional monstrous creature profile centred on Spirit Syphon; retain as unapproved until detailed balance and source review."
+}
