@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `outrider-squad` | adeptus_astartes | fast_attack | outrider-twin-bolt-rifle |
 | `skorpekh-destroyers` | necrons | shock_infantry | hyperphase-threshers |
 | `cronos-pain-engine` | drukhari | monstrous_creature | spirit-syphon |
 | `grimnyr` | leagues_of_votann | line_infantry | ancestral-ward-stave |
@@ -145,6 +146,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `outrider-twin-bolt-rifle` | adeptus_astartes | ballistic_slug |
 | `hyperphase-threshers` | necrons | melee_power |
 | `spirit-syphon` | drukhari | warp_daemon |
 | `ancestral-ward-stave` | leagues_of_votann | melee_force |
@@ -278,6 +280,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `outrider-squad-velocity_discrepancy` | `outrider-squad` | velocity_discrepancy | Warhammer 40,000 Faction Index: Adeptus Astartes |
 | `skorpekh-destroyers-transhuman_dread` | `skorpekh-destroyers` | transhuman_dread | Warhammer 40,000 Faction Index: Necrons |
 | `cronos-pain-engine-warp_corruption` | `cronos-pain-engine` | warp_corruption | Warhammer 40,000 Faction Index: Drukhari |
 | `grimnyr-warp_corruption` | `grimnyr` | warp_corruption | Warhammer 40,000 Faction Index: Leagues of Votann |
@@ -441,7 +444,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 | shock_infantry | 30 | intercessor, kasrkin, ork-boyz, chaos-chosen |
 | line_infantry | 31 | cadian-shock-trooper |
 | heavy_support | 25 | — |
-| fast_attack | 27 | — |
+| fast_attack | 28 | — |
 | monstrous_creature | 8 | — |
 | vehicle | 6 | — |
 | lord_of_war | 1 | — |
@@ -452,6 +455,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-28 | `outrider-squad`, `outrider-twin-bolt-rifle`, `outrider-squad-velocity_discrepancy` | statvault-wiki-agent |
 | 2026-12-27 | `skorpekh-destroyers`, `hyperphase-threshers`, `skorpekh-destroyers-transhuman_dread` | statvault-wiki-agent |
 | 2026-12-26 | `cronos-pain-engine`, `spirit-syphon`, `cronos-pain-engine-warp_corruption` | statvault-wiki-agent |
 | 2026-12-25 | `grimnyr`, `ancestral-ward-stave`, `grimnyr-warp_corruption` | statvault-wiki-agent |

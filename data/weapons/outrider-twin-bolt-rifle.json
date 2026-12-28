@@ -1,0 +1,27 @@
+{
+  "id": "41cc58ab-4ed6-4345-99bf-f5da1247ee58",
+  "slug": "outrider-twin-bolt-rifle",
+  "name": "Outrider Twin Bolt Rifle",
+  "type": "ballistic_slug",
+  "faction": "adeptus_astartes",
+  "engineDamage": {
+    "baseDamage": 34,
+    "armorPenetration": 24,
+    "attacksPerSecond": 1.5,
+    "rangeMeters": 190,
+    "accuracyPercent": 72,
+    "projectileVelocityMps": 700,
+    "burstCount": 2,
+    "reloadTimeSeconds": 1.8
+  },
+  "loreDescriptor": {
+    "caliber": "Solid, explosive or mass-reactive projectile",
+    "propellant": "Chemical or electromagnetic launch system",
+    "muzzleVelocityMps": 900,
+    "effectiveRangeKm": 0.9,
+    "loreEffectDescription": "Outrider Twin Bolt Rifle is the selected primary armament for Outrider Squad. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Adeptus Astartes. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "outrider-twin-bolt-rifle-icon",
+  "artImagePath": "/assets/art/outrider_twin_bolt_rifle.jpg"
+}
