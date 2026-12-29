@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "sentinel-autocannon",
-  "tacticalDescription": "Provisional vehicle profile centred on Sentinel Autocannon; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional vehicle profile centred on Sentinel Autocannon; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/armoured-sentinel_multiview_0.png",
+    "assets/art/armoured-sentinel_multiview_1.png",
+    "assets/art/armoured-sentinel_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/armoured-sentinel_concept.png",
+  "artImagePath": "assets/art/armoured-sentinel_concept.png"
 }
