@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `armoured-sentinel` | astra_militarum | vehicle | sentinel-autocannon |
 | `outrider-squad` | adeptus_astartes | fast_attack | outrider-twin-bolt-rifle |
 | `skorpekh-destroyers` | necrons | shock_infantry | hyperphase-threshers |
 | `cronos-pain-engine` | drukhari | monstrous_creature | spirit-syphon |
@@ -146,6 +147,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `sentinel-autocannon` | astra_militarum | ballistic_slug |
 | `outrider-twin-bolt-rifle` | adeptus_astartes | ballistic_slug |
 | `hyperphase-threshers` | necrons | melee_power |
 | `spirit-syphon` | drukhari | warp_daemon |
@@ -280,6 +282,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `armoured-sentinel-armor_durability` | `armoured-sentinel` | armor_durability | Warhammer 40,000 Faction Index: Astra Militarum |
 | `outrider-squad-velocity_discrepancy` | `outrider-squad` | velocity_discrepancy | Warhammer 40,000 Faction Index: Adeptus Astartes |
 | `skorpekh-destroyers-transhuman_dread` | `skorpekh-destroyers` | transhuman_dread | Warhammer 40,000 Faction Index: Necrons |
 | `cronos-pain-engine-warp_corruption` | `cronos-pain-engine` | warp_corruption | Warhammer 40,000 Faction Index: Drukhari |
@@ -446,7 +449,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 | heavy_support | 25 | — |
 | fast_attack | 28 | — |
 | monstrous_creature | 8 | — |
-| vehicle | 6 | — |
+| vehicle | 7 | — |
 | lord_of_war | 1 | — |
 
 ---
@@ -455,6 +458,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-29 | `armoured-sentinel`, `sentinel-autocannon`, `armoured-sentinel-armor_durability` | statvault-wiki-agent |
 | 2026-12-28 | `outrider-squad`, `outrider-twin-bolt-rifle`, `outrider-squad-velocity_discrepancy` | statvault-wiki-agent |
 | 2026-12-27 | `skorpekh-destroyers`, `hyperphase-threshers`, `skorpekh-destroyers-transhuman_dread` | statvault-wiki-agent |
 | 2026-12-26 | `cronos-pain-engine`, `spirit-syphon`, `cronos-pain-engine-warp_corruption` | statvault-wiki-agent |

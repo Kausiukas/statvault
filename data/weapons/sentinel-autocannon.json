@@ -1,0 +1,27 @@
+{
+  "id": "bc56dc39-6063-4608-ba6f-9410efe2a093",
+  "slug": "sentinel-autocannon",
+  "name": "Sentinel Autocannon",
+  "type": "ballistic_slug",
+  "faction": "astra_militarum",
+  "engineDamage": {
+    "baseDamage": 34,
+    "armorPenetration": 24,
+    "attacksPerSecond": 1.5,
+    "rangeMeters": 190,
+    "accuracyPercent": 72,
+    "projectileVelocityMps": 700,
+    "burstCount": 2,
+    "reloadTimeSeconds": 1.8
+  },
+  "loreDescriptor": {
+    "caliber": "Solid, explosive or mass-reactive projectile",
+    "propellant": "Chemical or electromagnetic launch system",
+    "muzzleVelocityMps": 900,
+    "effectiveRangeKm": 0.9,
+    "loreEffectDescription": "Sentinel Autocannon is the selected primary armament for Armoured Sentinel. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Astra Militarum. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "sentinel-autocannon-icon",
+  "artImagePath": "/assets/art/sentinel_autocannon.jpg"
+}
