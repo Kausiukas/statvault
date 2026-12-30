@@ -1,0 +1,18 @@
+{
+  "id": "3c7a6f2f-5c74-48b9-8106-87ff86945b5c",
+  "unitSlug": "chaos-terminators",
+  "category": "armor_durability",
+  "citation": {
+    "title": "Warhammer 40,000 Faction Index: Chaos Space Marines",
+    "author": "Games Workshop",
+    "publisher": "Games Workshop",
+    "publicationYear": 2023,
+    "pageOrChapter": "Faction datasheet; exact page pending moderator verification"
+  },
+  "excerpt": "Editorial research note for Chaos Terminator Squad: this provisional annotation maps its battlefield identity and primary armament to a Warcore estimate. Verify the quantitative claims against the current official datasheet and a supporting narrative source before approval.",
+  "discrepancyFactor": 1.5,
+  "approvedByModerator": false,
+  "submittedAt": "2026-12-30T05:01:42.298Z",
+  "submittedBy": "statvault-wiki-agent",
+  "upvotes": 0
+}

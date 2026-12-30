@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `chaos-terminators` | chaos_space_marines | heavy_support | chaos-combi-bolter |
 | `armoured-sentinel` | astra_militarum | vehicle | sentinel-autocannon |
 | `outrider-squad` | adeptus_astartes | fast_attack | outrider-twin-bolt-rifle |
 | `skorpekh-destroyers` | necrons | shock_infantry | hyperphase-threshers |
@@ -147,6 +148,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `chaos-combi-bolter` | chaos_space_marines | ballistic_slug |
 | `sentinel-autocannon` | astra_militarum | ballistic_slug |
 | `outrider-twin-bolt-rifle` | adeptus_astartes | ballistic_slug |
 | `hyperphase-threshers` | necrons | melee_power |
@@ -282,6 +284,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `chaos-terminators-armor_durability` | `chaos-terminators` | armor_durability | Warhammer 40,000 Faction Index: Chaos Space Marines |
 | `armoured-sentinel-armor_durability` | `armoured-sentinel` | armor_durability | Warhammer 40,000 Faction Index: Astra Militarum |
 | `outrider-squad-velocity_discrepancy` | `outrider-squad` | velocity_discrepancy | Warhammer 40,000 Faction Index: Adeptus Astartes |
 | `skorpekh-destroyers-transhuman_dread` | `skorpekh-destroyers` | transhuman_dread | Warhammer 40,000 Faction Index: Necrons |
@@ -446,7 +449,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 |------|-------|---------|
 | shock_infantry | 30 | intercessor, kasrkin, ork-boyz, chaos-chosen |
 | line_infantry | 31 | cadian-shock-trooper |
-| heavy_support | 25 | — |
+| heavy_support | 26 | — |
 | fast_attack | 28 | — |
 | monstrous_creature | 8 | — |
 | vehicle | 7 | — |
@@ -458,6 +461,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2026-12-30 | `chaos-terminators`, `chaos-combi-bolter`, `chaos-terminators-armor_durability` | statvault-wiki-agent |
 | 2026-12-29 | `armoured-sentinel`, `sentinel-autocannon`, `armoured-sentinel-armor_durability` | statvault-wiki-agent |
 | 2026-12-28 | `outrider-squad`, `outrider-twin-bolt-rifle`, `outrider-squad-velocity_discrepancy` | statvault-wiki-agent |
 | 2026-12-27 | `skorpekh-destroyers`, `hyperphase-threshers`, `skorpekh-destroyers-transhuman_dread` | statvault-wiki-agent |

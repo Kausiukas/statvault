@@ -1,0 +1,27 @@
+{
+  "id": "9414fd92-972d-462d-afc3-5306ebf6213e",
+  "slug": "chaos-combi-bolter",
+  "name": "Chaos Combi-Bolter",
+  "type": "ballistic_slug",
+  "faction": "chaos_space_marines",
+  "engineDamage": {
+    "baseDamage": 34,
+    "armorPenetration": 24,
+    "attacksPerSecond": 1.5,
+    "rangeMeters": 190,
+    "accuracyPercent": 72,
+    "projectileVelocityMps": 700,
+    "burstCount": 2,
+    "reloadTimeSeconds": 1.8
+  },
+  "loreDescriptor": {
+    "caliber": "Solid, explosive or mass-reactive projectile",
+    "propellant": "Chemical or electromagnetic launch system",
+    "muzzleVelocityMps": 900,
+    "effectiveRangeKm": 0.9,
+    "loreEffectDescription": "Chaos Combi-Bolter is the selected primary armament for Chaos Terminator Squad. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Chaos Space Marines. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "chaos-combi-bolter-icon",
+  "artImagePath": "/assets/art/chaos_combi_bolter.jpg"
+}
