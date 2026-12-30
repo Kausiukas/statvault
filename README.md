@@ -34,15 +34,15 @@
 <!-- FEATURED_HEADER_START -->
 <div align="center">
 
-## 🌟 Daily Featured Dataslate: Armoured Sentinel
+## 🌟 Daily Featured Dataslate: Chaos Terminator Squad
 *Autonomous Ingestion Pipeline — Canonical Lore Research, Multi-View Asset Suite & Battlefield Concept Art*
 
 <table>
   <tr>
     <td align="center">
-      <img src="assets/art/armoured-sentinel_concept.png" alt="Armoured Sentinel in Action" width="100%" style="border-radius: 8px;" />
+      <img src="assets/art/chaos-terminators_concept.png" alt="Chaos Terminator Squad in Action" width="100%" style="border-radius: 8px;" />
       <br/>
-      <sub><b>⚔️ Tactical Reconnaissance Visual:</b> <i>Armoured Sentinel deployed in active battlefield engagement</i></sub>
+      <sub><b>⚔️ Tactical Reconnaissance Visual:</b> <i>Chaos Terminator Squad deployed in active battlefield engagement</i></sub>
     </td>
   </tr>
 </table>
@@ -50,25 +50,25 @@
 <table>
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/art/armoured-sentinel_multiview_0.png" alt="Armoured Sentinel" width="100%" style="border-radius: 8px; max-height: 320px; object-fit: contain;" />
+      <img src="assets/art/chaos-terminators_multiview_0.png" alt="Chaos Terminator Squad" width="100%" style="border-radius: 8px; max-height: 320px; object-fit: contain;" />
       <br/>
       <sub><b>StatVault Asset:</b> Primary Tactical Profile</sub>
     </td>
     <td width="62%" valign="top">
-      <h3><b>Armoured Sentinel</b></h3>
+      <h3><b>Chaos Terminator Squad</b></h3>
       <p>
-        <img src="https://img.shields.io/badge/Faction-ASTRA%20MILITARUM-446633?style=flat-square" />
-        <img src="https://img.shields.io/badge/Role-VEHICLE-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/Engine_Cost-1450%20pts-gold?style=flat-square" />
+        <img src="https://img.shields.io/badge/Faction-CHAOS%20SPACE%20MARINES-cc2222?style=flat-square" />
+        <img src="https://img.shields.io/badge/Role-HEAVY%20SUPPORT-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/Engine_Cost-900%20pts-gold?style=flat-square" />
       </p>
       <p><b>📖 Tactical Analysis:</b><br/>
-      <i>"Provisional vehicle profile centred on Sentinel Autocannon; retain as unapproved until detailed balance and source review."</i></p>
+      <i>"Provisional heavy support profile centred on Chaos Combi-Bolter; retain as unapproved until detailed balance and source review."</i></p>
       <p><b>⚡ Dual-Lens Engine vs Lore Balance:</b><br/>
-      • <b>Lore Armor Protection:</b> 118mm RHAe<br/>
-      • <b>In-Engine Durability:</b> 4200 HP (Armor Rating: 90)<br/>
-      • <b>RTS Tactical Speed:</b> 12.1 mph (19.4 km/h)<br/>
-      • <b>Primary Armament:</b> Sentinel Autocannon (AP: 24, Base Dmg: 34)<br/>
-      • <b>Lore Phenomenon:</b> Armoured Sentinel is a Astra Militarum vehicle formation queued for corpus expansion. Temporary static backlog seed; quantitative values req...</p>
+      • <b>Lore Armor Protection:</b> 290mm RHAe<br/>
+      • <b>In-Engine Durability:</b> 1500 HP (Armor Rating: 125)<br/>
+      • <b>RTS Tactical Speed:</b> 9.4 mph (15.1 km/h)<br/>
+      • <b>Primary Armament:</b> Chaos Combi-Bolter (AP: 24, Base Dmg: 34)<br/>
+      • <b>Lore Phenomenon:</b> Chaos Terminator Squad is a Chaos Space Marines heavy support formation queued for corpus expansion. Temporary static backlog seed; quantita...</p>
     </td>
   </tr>
 </table>
@@ -78,25 +78,25 @@
     <th colspan="3" align="center">🧬 Unit Orthographic Multi-View (3 Angles)</th>
   </tr>
   <tr>
-    <td width="33%" align="center"><sub><b>Front Profile (0°)</b></sub><br/><br/><a href="assets/art/armoured-sentinel_multiview_0.png"><img src="assets/art/armoured-sentinel_multiview_0.png" width="150" alt="Front Profile" /></a></td>
-    <td width="33%" align="center"><sub><b>Flank Profile (90°)</b></sub><br/><br/><a href="assets/art/armoured-sentinel_multiview_1.png"><img src="assets/art/armoured-sentinel_multiview_1.png" width="150" alt="Flank Profile" /></a></td>
-    <td width="33%" align="center"><sub><b>Dorsal Profile (180°)</b></sub><br/><br/><a href="assets/art/armoured-sentinel_multiview_2.png"><img src="assets/art/armoured-sentinel_multiview_2.png" width="150" alt="Dorsal Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Front Profile (0°)</b></sub><br/><br/><a href="assets/art/chaos-terminators_multiview_0.png"><img src="assets/art/chaos-terminators_multiview_0.png" width="150" alt="Front Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Flank Profile (90°)</b></sub><br/><br/><a href="assets/art/chaos-terminators_multiview_1.png"><img src="assets/art/chaos-terminators_multiview_1.png" width="150" alt="Flank Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Dorsal Profile (180°)</b></sub><br/><br/><a href="assets/art/chaos-terminators_multiview_2.png"><img src="assets/art/chaos-terminators_multiview_2.png" width="150" alt="Dorsal Profile" /></a></td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <th colspan="3" align="center">⚔️ Primary Armament Multi-View: Sentinel Autocannon</th>
+    <th colspan="3" align="center">⚔️ Primary Armament Multi-View: Chaos Combi-Bolter</th>
   </tr>
   <tr>
-    <td width="33%" align="center"><sub><b>Lateral Aspect</b></sub><br/><br/><a href="assets/art/sentinel-autocannon_multiview_0.png"><img src="assets/art/sentinel-autocannon_multiview_0.png" width="90" alt="Weapon View 1" /></a></td>
-    <td width="33%" align="center"><sub><b>Dorsal Aspect</b></sub><br/><br/><a href="assets/art/sentinel-autocannon_multiview_1.png"><img src="assets/art/sentinel-autocannon_multiview_1.png" width="90" alt="Weapon View 2" /></a></td>
-    <td width="33%" align="center"><sub><b>Cutting/Barrel Aspect</b></sub><br/><br/><a href="assets/art/sentinel-autocannon_multiview_2.png"><img src="assets/art/sentinel-autocannon_multiview_2.png" width="90" alt="Weapon View 3" /></a></td>
+    <td width="33%" align="center"><sub><b>Lateral Aspect</b></sub><br/><br/><a href="assets/art/chaos-combi-bolter_multiview_0.png"><img src="assets/art/chaos-combi-bolter_multiview_0.png" width="90" alt="Weapon View 1" /></a></td>
+    <td width="33%" align="center"><sub><b>Dorsal Aspect</b></sub><br/><br/><a href="assets/art/chaos-combi-bolter_multiview_1.png"><img src="assets/art/chaos-combi-bolter_multiview_1.png" width="90" alt="Weapon View 2" /></a></td>
+    <td width="33%" align="center"><sub><b>Cutting/Barrel Aspect</b></sub><br/><br/><a href="assets/art/chaos-combi-bolter_multiview_2.png"><img src="assets/art/chaos-combi-bolter_multiview_2.png" width="90" alt="Weapon View 3" /></a></td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="data/units/armoured-sentinel.json"><b>📄 Inspect Unit Dataslate (.json)</b></a> • <a href="data/weapons/sentinel-autocannon.json"><b>💥 Weapon Specs (.json)</b></a>
+  <a href="data/units/chaos-terminators.json"><b>📄 Inspect Unit Dataslate (.json)</b></a> • <a href="data/weapons/chaos-combi-bolter.json"><b>💥 Weapon Specs (.json)</b></a>
 </p>
 
 </div>
