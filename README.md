@@ -34,15 +34,15 @@
 <!-- FEATURED_HEADER_START -->
 <div align="center">
 
-## 🌟 Daily Featured Dataslate: Chaos Terminator Squad
+## 🌟 Daily Featured Dataslate: Ork Warbikers
 *Autonomous Ingestion Pipeline — Canonical Lore Research, Multi-View Asset Suite & Battlefield Concept Art*
 
 <table>
   <tr>
     <td align="center">
-      <img src="assets/art/chaos-terminators_concept.png" alt="Chaos Terminator Squad in Action" width="100%" style="border-radius: 8px;" />
+      <img src="assets/art/warbikers_concept.png" alt="Ork Warbikers in Action" width="100%" style="border-radius: 8px;" />
       <br/>
-      <sub><b>⚔️ Tactical Reconnaissance Visual:</b> <i>Chaos Terminator Squad deployed in active battlefield engagement</i></sub>
+      <sub><b>⚔️ Tactical Reconnaissance Visual:</b> <i>Ork Warbikers deployed in active battlefield engagement</i></sub>
     </td>
   </tr>
 </table>
@@ -50,25 +50,25 @@
 <table>
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/art/chaos-terminators_multiview_0.png" alt="Chaos Terminator Squad" width="100%" style="border-radius: 8px; max-height: 320px; object-fit: contain;" />
+      <img src="assets/art/warbikers_multiview_0.png" alt="Ork Warbikers" width="100%" style="border-radius: 8px; max-height: 320px; object-fit: contain;" />
       <br/>
       <sub><b>StatVault Asset:</b> Primary Tactical Profile</sub>
     </td>
     <td width="62%" valign="top">
-      <h3><b>Chaos Terminator Squad</b></h3>
+      <h3><b>Ork Warbikers</b></h3>
       <p>
-        <img src="https://img.shields.io/badge/Faction-CHAOS%20SPACE%20MARINES-cc2222?style=flat-square" />
-        <img src="https://img.shields.io/badge/Role-HEAVY%20SUPPORT-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/Engine_Cost-900%20pts-gold?style=flat-square" />
+        <img src="https://img.shields.io/badge/Faction-ORKS-228822?style=flat-square" />
+        <img src="https://img.shields.io/badge/Role-FAST%20ATTACK-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/Engine_Cost-820%20pts-gold?style=flat-square" />
       </p>
       <p><b>📖 Tactical Analysis:</b><br/>
-      <i>"Provisional heavy support profile centred on Chaos Combi-Bolter; retain as unapproved until detailed balance and source review."</i></p>
+      <i>"Provisional fast attack profile centred on Warbike Dakkagun; retain as unapproved until detailed balance and source review."</i></p>
       <p><b>⚡ Dual-Lens Engine vs Lore Balance:</b><br/>
-      • <b>Lore Armor Protection:</b> 290mm RHAe<br/>
-      • <b>In-Engine Durability:</b> 1500 HP (Armor Rating: 125)<br/>
-      • <b>RTS Tactical Speed:</b> 9.4 mph (15.1 km/h)<br/>
-      • <b>Primary Armament:</b> Chaos Combi-Bolter (AP: 24, Base Dmg: 34)<br/>
-      • <b>Lore Phenomenon:</b> Chaos Terminator Squad is a Chaos Space Marines heavy support formation queued for corpus expansion. Temporary static backlog seed; quantita...</p>
+      • <b>Lore Armor Protection:</b> 63mm RHAe<br/>
+      • <b>In-Engine Durability:</b> 1100 HP (Armor Rating: 50)<br/>
+      • <b>RTS Tactical Speed:</b> 15.9 mph (25.6 km/h)<br/>
+      • <b>Primary Armament:</b> Warbike Dakkagun (AP: 24, Base Dmg: 34)<br/>
+      • <b>Lore Phenomenon:</b> Ork Warbikers is a Orks fast attack formation queued for corpus expansion. Temporary static backlog seed; quantitative values require source...</p>
     </td>
   </tr>
 </table>
@@ -78,25 +78,25 @@
     <th colspan="3" align="center">🧬 Unit Orthographic Multi-View (3 Angles)</th>
   </tr>
   <tr>
-    <td width="33%" align="center"><sub><b>Front Profile (0°)</b></sub><br/><br/><a href="assets/art/chaos-terminators_multiview_0.png"><img src="assets/art/chaos-terminators_multiview_0.png" width="150" alt="Front Profile" /></a></td>
-    <td width="33%" align="center"><sub><b>Flank Profile (90°)</b></sub><br/><br/><a href="assets/art/chaos-terminators_multiview_1.png"><img src="assets/art/chaos-terminators_multiview_1.png" width="150" alt="Flank Profile" /></a></td>
-    <td width="33%" align="center"><sub><b>Dorsal Profile (180°)</b></sub><br/><br/><a href="assets/art/chaos-terminators_multiview_2.png"><img src="assets/art/chaos-terminators_multiview_2.png" width="150" alt="Dorsal Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Front Profile (0°)</b></sub><br/><br/><a href="assets/art/warbikers_multiview_0.png"><img src="assets/art/warbikers_multiview_0.png" width="150" alt="Front Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Flank Profile (90°)</b></sub><br/><br/><a href="assets/art/warbikers_multiview_1.png"><img src="assets/art/warbikers_multiview_1.png" width="150" alt="Flank Profile" /></a></td>
+    <td width="33%" align="center"><sub><b>Dorsal Profile (180°)</b></sub><br/><br/><a href="assets/art/warbikers_multiview_2.png"><img src="assets/art/warbikers_multiview_2.png" width="150" alt="Dorsal Profile" /></a></td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <th colspan="3" align="center">⚔️ Primary Armament Multi-View: Chaos Combi-Bolter</th>
+    <th colspan="3" align="center">⚔️ Primary Armament Multi-View: Warbike Dakkagun</th>
   </tr>
   <tr>
-    <td width="33%" align="center"><sub><b>Lateral Aspect</b></sub><br/><br/><a href="assets/art/chaos-combi-bolter_multiview_0.png"><img src="assets/art/chaos-combi-bolter_multiview_0.png" width="90" alt="Weapon View 1" /></a></td>
-    <td width="33%" align="center"><sub><b>Dorsal Aspect</b></sub><br/><br/><a href="assets/art/chaos-combi-bolter_multiview_1.png"><img src="assets/art/chaos-combi-bolter_multiview_1.png" width="90" alt="Weapon View 2" /></a></td>
-    <td width="33%" align="center"><sub><b>Cutting/Barrel Aspect</b></sub><br/><br/><a href="assets/art/chaos-combi-bolter_multiview_2.png"><img src="assets/art/chaos-combi-bolter_multiview_2.png" width="90" alt="Weapon View 3" /></a></td>
+    <td width="33%" align="center"><sub><b>Lateral Aspect</b></sub><br/><br/><a href="assets/art/warbike-dakkagun_multiview_0.png"><img src="assets/art/warbike-dakkagun_multiview_0.png" width="90" alt="Weapon View 1" /></a></td>
+    <td width="33%" align="center"><sub><b>Dorsal Aspect</b></sub><br/><br/><a href="assets/art/warbike-dakkagun_multiview_1.png"><img src="assets/art/warbike-dakkagun_multiview_1.png" width="90" alt="Weapon View 2" /></a></td>
+    <td width="33%" align="center"><sub><b>Cutting/Barrel Aspect</b></sub><br/><br/><a href="assets/art/warbike-dakkagun_multiview_2.png"><img src="assets/art/warbike-dakkagun_multiview_2.png" width="90" alt="Weapon View 3" /></a></td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="data/units/chaos-terminators.json"><b>📄 Inspect Unit Dataslate (.json)</b></a> • <a href="data/weapons/chaos-combi-bolter.json"><b>💥 Weapon Specs (.json)</b></a>
+  <a href="data/units/warbikers.json"><b>📄 Inspect Unit Dataslate (.json)</b></a> • <a href="data/weapons/warbike-dakkagun.json"><b>💥 Weapon Specs (.json)</b></a>
 </p>
 
 </div>
