@@ -1,0 +1,27 @@
+{
+  "id": "05dba2b8-e297-4c71-b52a-2b97b5d0cb26",
+  "slug": "war-walker-bright-lance",
+  "name": "War Walker Bright Lance",
+  "type": "energy_las",
+  "faction": "aeldari",
+  "engineDamage": {
+    "baseDamage": 28,
+    "armorPenetration": 20,
+    "attacksPerSecond": 1.8,
+    "rangeMeters": 220,
+    "accuracyPercent": 78,
+    "projectileVelocityMps": 1200,
+    "burstCount": 2,
+    "reloadTimeSeconds": 1.4
+  },
+  "loreDescriptor": {
+    "caliber": "Coherent high-energy light pulse",
+    "propellant": "Rechargeable power cell",
+    "muzzleVelocityMps": 299792458,
+    "effectiveRangeKm": 1.2,
+    "loreEffectDescription": "War Walker Bright Lance is the selected primary armament for War Walker. Temporary static backlog seed; quantitative values require source-by-source moderator verification.",
+    "citation": "Warhammer 40,000 Faction Index: Aeldari. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
+  },
+  "iconSlug": "war-walker-bright-lance-icon",
+  "artImagePath": "/assets/art/war_walker_bright_lance.jpg"
+}

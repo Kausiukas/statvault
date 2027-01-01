@@ -1,0 +1,18 @@
+{
+  "id": "da31dd58-42f5-4695-a93d-e88c50dfdaee",
+  "unitSlug": "war-walker",
+  "category": "armor_durability",
+  "citation": {
+    "title": "Warhammer 40,000 Faction Index: Aeldari",
+    "author": "Games Workshop",
+    "publisher": "Games Workshop",
+    "publicationYear": 2023,
+    "pageOrChapter": "Faction datasheet; exact page pending moderator verification"
+  },
+  "excerpt": "Editorial research note for War Walker: this provisional annotation maps its battlefield identity and primary armament to a Warcore estimate. Verify the quantitative claims against the current official datasheet and a supporting narrative source before approval.",
+  "discrepancyFactor": 1.5,
+  "approvedByModerator": false,
+  "submittedAt": "2027-01-01T05:01:51.181Z",
+  "submittedBy": "statvault-wiki-agent",
+  "upvotes": 0
+}

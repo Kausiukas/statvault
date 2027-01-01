@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `war-walker` | aeldari | vehicle | war-walker-bright-lance |
 | `warbikers` | orks | fast_attack | warbike-dakkagun |
 | `chaos-terminators` | chaos_space_marines | heavy_support | chaos-combi-bolter |
 | `armoured-sentinel` | astra_militarum | vehicle | sentinel-autocannon |
@@ -149,6 +150,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `war-walker-bright-lance` | aeldari | energy_las |
 | `warbike-dakkagun` | orks | ballistic_slug |
 | `chaos-combi-bolter` | chaos_space_marines | ballistic_slug |
 | `sentinel-autocannon` | astra_militarum | ballistic_slug |
@@ -286,6 +288,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `war-walker-armor_durability` | `war-walker` | armor_durability | Warhammer 40,000 Faction Index: Aeldari |
 | `warbikers-velocity_discrepancy` | `warbikers` | velocity_discrepancy | Warhammer 40,000 Faction Index: Orks |
 | `chaos-terminators-armor_durability` | `chaos-terminators` | armor_durability | Warhammer 40,000 Faction Index: Chaos Space Marines |
 | `armoured-sentinel-armor_durability` | `armoured-sentinel` | armor_durability | Warhammer 40,000 Faction Index: Astra Militarum |
@@ -455,7 +458,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 | heavy_support | 26 | — |
 | fast_attack | 29 | — |
 | monstrous_creature | 8 | — |
-| vehicle | 7 | — |
+| vehicle | 8 | — |
 | lord_of_war | 1 | — |
 
 ---
@@ -464,6 +467,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2027-01-01 | `war-walker`, `war-walker-bright-lance`, `war-walker-armor_durability` | statvault-wiki-agent |
 | 2026-12-31 | `warbikers`, `warbike-dakkagun`, `warbikers-velocity_discrepancy` | statvault-wiki-agent |
 | 2026-12-30 | `chaos-terminators`, `chaos-combi-bolter`, `chaos-terminators-armor_durability` | statvault-wiki-agent |
 | 2026-12-29 | `armoured-sentinel`, `sentinel-autocannon`, `armoured-sentinel-armor_durability` | statvault-wiki-agent |
