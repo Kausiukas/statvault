@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "war-walker-bright-lance",
-  "tacticalDescription": "Provisional vehicle profile centred on War Walker Bright Lance; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional vehicle profile centred on War Walker Bright Lance; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/war-walker_multiview_0.png",
+    "assets/art/war-walker_multiview_1.png",
+    "assets/art/war-walker_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/war-walker_concept.png",
+  "artImagePath": "assets/art/war-walker_concept.png"
 }

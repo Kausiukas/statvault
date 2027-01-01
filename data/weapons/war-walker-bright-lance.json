@@ -23,5 +23,10 @@
     "citation": "Warhammer 40,000 Faction Index: Aeldari. Temporary static backlog seed; quantitative values require source-by-source moderator verification."
   },
   "iconSlug": "war-walker-bright-lance-icon",
-  "artImagePath": "/assets/art/war_walker_bright_lance.jpg"
+  "artImagePath": "assets/art/war-walker-bright-lance_multiview_0.png",
+  "multiviewImages": [
+    "assets/art/war-walker-bright-lance_multiview_0.png",
+    "assets/art/war-walker-bright-lance_multiview_1.png",
+    "assets/art/war-walker-bright-lance_multiview_2.png"
+  ]
 }
