@@ -1,0 +1,18 @@
+{
+  "id": "ff0ddda8-150e-472d-86d7-3eb039983741",
+  "unitSlug": "hive-guard",
+  "category": "armor_durability",
+  "citation": {
+    "title": "Warhammer 40,000 Faction Index: Tyranids",
+    "author": "Games Workshop",
+    "publisher": "Games Workshop",
+    "publicationYear": 2023,
+    "pageOrChapter": "Faction datasheet; exact page pending moderator verification"
+  },
+  "excerpt": "Editorial research note for Hive Guard Brood: this provisional annotation maps its battlefield identity and primary armament to a Warcore estimate. Verify the quantitative claims against the current official datasheet and a supporting narrative source before approval.",
+  "discrepancyFactor": 1.5,
+  "approvedByModerator": false,
+  "submittedAt": "2027-01-02T05:01:51.407Z",
+  "submittedBy": "statvault-wiki-agent",
+  "upvotes": 0
+}

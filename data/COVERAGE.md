@@ -12,6 +12,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Role | Primary weapon |
 |------|---------|------|----------------|
+| `hive-guard` | tyranids | heavy_support | impaler-cannon |
 | `war-walker` | aeldari | vehicle | war-walker-bright-lance |
 | `warbikers` | orks | fast_attack | warbike-dakkagun |
 | `chaos-terminators` | chaos_space_marines | heavy_support | chaos-combi-bolter |
@@ -150,6 +151,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Faction | Type |
 |------|---------|------|
+| `impaler-cannon` | tyranids | bio_weapon |
 | `war-walker-bright-lance` | aeldari | energy_las |
 | `warbike-dakkagun` | orks | ballistic_slug |
 | `chaos-combi-bolter` | chaos_space_marines | ballistic_slug |
@@ -288,6 +290,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Slug | Unit | Category | Source |
 |------|------|----------|--------|
+| `hive-guard-armor_durability` | `hive-guard` | armor_durability | Warhammer 40,000 Faction Index: Tyranids |
 | `war-walker-armor_durability` | `war-walker` | armor_durability | Warhammer 40,000 Faction Index: Aeldari |
 | `warbikers-velocity_discrepancy` | `warbikers` | velocity_discrepancy | Warhammer 40,000 Faction Index: Orks |
 | `chaos-terminators-armor_durability` | `chaos-terminators` | armor_durability | Warhammer 40,000 Faction Index: Chaos Space Marines |
@@ -455,7 +458,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 |------|-------|---------|
 | shock_infantry | 30 | intercessor, kasrkin, ork-boyz, chaos-chosen |
 | line_infantry | 31 | cadian-shock-trooper |
-| heavy_support | 26 | — |
+| heavy_support | 27 | — |
 | fast_attack | 29 | — |
 | monstrous_creature | 8 | — |
 | vehicle | 8 | — |
@@ -467,6 +470,7 @@ Tracks which units, weapons, and lore annotations exist in the corpus. The daily
 
 | Date | Slug | Added by |
 |------|------|----------|
+| 2027-01-02 | `hive-guard`, `impaler-cannon`, `hive-guard-armor_durability` | statvault-wiki-agent |
 | 2027-01-01 | `war-walker`, `war-walker-bright-lance`, `war-walker-armor_durability` | statvault-wiki-agent |
 | 2026-12-31 | `warbikers`, `warbike-dakkagun`, `warbikers-velocity_discrepancy` | statvault-wiki-agent |
 | 2026-12-30 | `chaos-terminators`, `chaos-combi-bolter`, `chaos-terminators-armor_durability` | statvault-wiki-agent |
