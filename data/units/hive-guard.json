@@ -60,5 +60,12 @@
     }
   },
   "primaryWeaponSlug": "impaler-cannon",
-  "tacticalDescription": "Provisional heavy support profile centred on Impaler Cannon; retain as unapproved until detailed balance and source review."
+  "tacticalDescription": "Provisional heavy support profile centred on Impaler Cannon; retain as unapproved until detailed balance and source review.",
+  "multiviewImages": [
+    "assets/art/hive-guard_multiview_0.png",
+    "assets/art/hive-guard_multiview_1.png",
+    "assets/art/hive-guard_multiview_2.png"
+  ],
+  "conceptArtPath": "assets/art/hive-guard_concept.png",
+  "artImagePath": "assets/art/hive-guard_concept.png"
 }
